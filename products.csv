@@ -1,4 +1,34 @@
 id,title,description,availability,condition,price,link,image_link,brand,item_group_id,custom_label_0
+8412,Kingston FURY Renegade Silver 96GB,"ძირითადი მახასიათებლები 
+ 
+ მწარმოებელი: Kingston 
+ სერია: Kingston FURY Renegade 
+ მოდელი / PN: KF560C32RSK2-96 
+ მეხსიერების ტიპი: DDR5 SDRAM 
+ მეხსიერების მოცულობა: 96GB (2x48GB) 
+ სიჩქარე: 6000MT/s (DDR5-6000) 
+ CAS დაყოვნება: CL32 
+ ტაიმინგები: 32-38-38 
+ სამუშაო ძაბვა: 1.35V 
+ პროფილების მხარდაჭერა: Intel XMP 3.0 
+ მოდულის ტიპი: Non-ECC Unbuffered DIMM 
+ ფორმ-ფაქტორი: 288-pin DIMM 
+ Rank / ორგანიზაცია: 2Rx8 
+ On-Die ECC: კი 
+ RGB განათება: არა 
+ ფერი: Silver / Black 
+ სიმაღლე: 39.2 mm 
+ სამუშაო ტემპერატურა: 0°C to +85°C 
+ კონტაქტები: Gold 
+ 
+ მეხსიერების პროფილები 
+ 
+ JEDEC სტანდარტული პროფილი: DDR5-4800 CL40-39-39 @ 1.1V 
+ XMP პროფილი #1: DDR5-6000 CL32-38-38 @ 1.35V 
+ XMP პროფილი #2: DDR5-5600 CL40-40-40 @ 1.25V 
+ XMP პროფილი #3: DDR5-4800 CL38-38-38 @ 1.1V 
+ 
+  ოფიციალური მწარმოებლის საიტი:   https://www.kingston.com/datasheets/KF560C32RSK2-96.pdf",in stock,new,4835 GEL,https://ivago.ge/product/kingston-fury-renegade-silver-96gb/,https://ivago.ge/wp-content/uploads/2026/12/Kingston-FURY-Renegade-Silver-96GB_ivago.jpg,Ivago,,operatiuli
 8407,Intel Core i5 14400F,"ძირითადი მახასიათებლები 
  
  ბირთვები: 10 
