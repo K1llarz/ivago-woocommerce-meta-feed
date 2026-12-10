@@ -1,4 +1,44 @@
 id,title,description,availability,condition,price,link,image_link,brand,item_group_id,custom_label_0
+8423,Goodram IRDM DDR5 32GB 6000MT/s IR-6000D564L30S/32GDC,"Goodram IR-6000D564L30S/32GDC — მახასიათებლები 
+ 
+ მწარმოებელი: Goodram 
+ სერია: IRDM 
+ მოდელი / PN: IR-6000D564L30S/32GDC 
+ მეხსიერების ტიპი: DDR5 
+ მეხსიერების მოცულობა: 32GB (2x16GB) 
+ სიჩქარე: 6000 MT/s 
+ CAS დაყოვნება: CL30 
+ ტაიმინგები: 30-36-36-76 
+ სამუშაო ძაბვა: 1.35 V 
+ მოდულის ტიპი: UDIMM 
+ ფერი: Black 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+ ოფიციალური მწარმოებლის საიტი:  https://www.goodram.com/wp-content/uploads/datasheet-irdm-ddr5_dimm-1.6-eng-1.pdf",in stock,new,2090 GEL,https://ivago.ge/product/goodram-irdm-ddr5-32gb-6000mt-s-ir-6000d564l30s-32gdc/,https://ivago.ge/wp-content/uploads/2026/12/Goodram-IRDM-DDR5-32GB_ivago.jpg,Ivago,,operatiuli
+8420,Goodram IRDM RGB DDR5 32GB 6000MT/s IRG-60D5L30S/32GDC,"Goodram IRDM RGB DDR5 32GB 6000MT/s IRG-60D5L30S/32GDC — მახასიათებლები 
+ Goodram IRG-60D5L30S/32GDC — მახასიათებლები 
+ 
+ მწარმოებელი: Goodram 
+ სერია: IRDM RGB 
+ მოდელი / PN: IRG-60D5L30S/32GDC 
+ მეხსიერების ტიპი: DDR5 
+ მეხსიერების მოცულობა: 32GB (2x16GB) 
+ სიჩქარე: 6000 MT/s 
+ CAS დაყოვნება: CL30 
+ ტაიმინგები: 30-38-38 
+ სამუშაო ძაბვა: 1.35 V 
+ პროფილების მხარდაჭერა: Intel XMP 3.0 / AMD EXPO 
+ მოდულის ტიპი: UDIMM 
+ On-Die ECC: კი 
+ RGB განათება: ARGB 
+ ფერი: Black 
+ სიმაღლე: 44.8 mm 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.goodram.com/wp-content/uploads/datasheet-irdm-ddr5_rgb-v.1.2-eng-1.pdf  
+ იხილეთ ასევე:  ოპერატიული  ·  Goodram",in stock,new,2170 GEL,https://ivago.ge/product/goodram-irdm-rgb-ddr5-32gb-6000mt-s-irg-60d5l30s-32gdc/,https://ivago.ge/wp-content/uploads/2026/12/Goodram-IRDM-RGB-DDR5-32GB_ivago.jpg,Ivago,,operatiuli
 8412,Kingston FURY Renegade Silver 96GB,"Kingston FURY Renegade Silver 96GB — მახასიათებლები 
  
  მწარმოებელი: Kingston 
@@ -19,7 +59,6 @@ id,title,description,availability,condition,price,link,image_link,brand,item_gro
  ფერი: Silver / Black 
  სიმაღლე: 39.2 mm 
  სამუშაო ტემპერატურა: 0°C to +85°C 
- კონტაქტები: Gold 
  
  მეხსიერების პროფილები 
  
@@ -28,6 +67,8 @@ id,title,description,availability,condition,price,link,image_link,brand,item_gro
  XMP პროფილი #2: DDR5-5600 CL40-40-40 @ 1.25V 
  XMP პროფილი #3: DDR5-4800 CL38-38-38 @ 1.1V 
  
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
   ოფიციალური მწარმოებლის საიტი:   https://www.kingston.com/datasheets/KF560C32RSK2-96.pdf  
  იხილეთ ასევე:  ოპერატიული  ·  Kingston",in stock,new,4835 GEL,https://ivago.ge/product/kingston-fury-renegade-silver-96gb/,https://ivago.ge/wp-content/uploads/2026/12/Kingston-FURY-Renegade-Silver-96GB_ivago.jpg,Ivago,,operatiuli
 8407,Intel Core i5 14400F,"ძირითადი მახასიათებლები 
@@ -2934,54 +2975,41 @@ id,title,description,availability,condition,price,link,image_link,brand,item_gro
  XMP/EXPO პროფილების ხელმისაწვდომობა და მაქსიმალური სიჩქარე დამოკიდებულია პროცესორისა და დედა დაფის მხარდაჭერაზე. საჭიროების შემთხვევაში შესაბამისი პროფილი BIOS/UEFI-დან უნდა გააქტიურდეს. 
  ოფიციალური Kingston Parts Search: https://www.kingston.com/en/memory/search?partid=KF556C36BBEAK2-32 
  ოფიციალური Kingston datasheet: https://www.kingston.com/datasheets/KF556C36BBEAK2-32.pdf",in stock,new,1740 GEL,https://ivago.ge/product/kingston-kf556c36bbeak2-32/,https://ivago.ge/wp-content/uploads/2026/08/16GB-DDR5-SDRAM-Memory-Kit-kf556c36bbeak2-32_fb805e53-ca7f-4c0c-8495-9d8e2cafd7f2.be008b8381969030ed5e85a4daae0825.jpeg,Ivago,,operatiuli
-7537,Kingston KF556C36BBEK2-32,"Kingston FURY Beast 32GB DDR5 ოპერატიული მეხსიერება. მოდული გათვლილია 5600MT/s (DDR5-5600) სიჩქარეზე CL36 დაყოვნებით. ტესტირებული ტაიმინგებია 36-38-38, სამუშაო ძაბვა — 1.25V. მხარდაჭერილია AMD EXPO 1.0 / Intel XMP 3.0. მოდულის კონფიგურაცია: Non-ECC Unbuffered DIMM (Kit of 2), 288-pin DIMM, 1Rx8. კომპლექტის სრული მოცულობაა 32GB (2x16GB). 
-  ძირითადი მახასიათებლები:  
+7537,Kingston FURY 32GB KF556C36BBEK2-32,"Kingston KF556C36BBEK2-32 — მახასიათებლები 
  
+ მწარმოებელი: Kingston 
  სერია: Kingston FURY Beast 
- Part Number: KF556C36BBEK2-32 
- მეხსიერების მოცულობა: 32GB 
- სრული მოცულობა: 32GB (2x16GB) 
- ერთი მოდულის მოცულობა: 16GB 
- კომპლექტი: 2 x 16GB 
+ მოდელი / PN: KF556C36BBEK2-32 
  მეხსიერების ტიპი: DDR5 SDRAM 
+ მეხსიერების მოცულობა: 32GB (2x16GB) 
  სიჩქარე: 5600MT/s (DDR5-5600) 
  CAS დაყოვნება: CL36 
  ტაიმინგები: 36-38-38 
- ძაბვა: 1.25V 
- მეხსიერების პროფილი: 5600MT/s 36-38-38 1.25V 
+ სამუშაო ძაბვა: 1.25V 
  პროფილების მხარდაჭერა: AMD EXPO 1.0 / Intel XMP 3.0 
- EXPO პროფილი #0: DDR5-5600 CL36-38-38 @ 1.25V 
- EXPO პროფილი #1: DDR5-5200 CL40-40-40 @ 1.25V 
- XMP პროფილი #1: DDR5-5600 CL36-38-38 @ 1.25V 
- 
-  დამატებითი ტექნიკური მონაცემები:  
- 
- XMP პროფილი #2: DDR5-5200 CL40-40-40 @ 1.25V 
- JEDEC სტანდარტული პროფილი: DDR5-4800 CL40-39-39 @ 1.1V 
  მოდულის ტიპი: Non-ECC Unbuffered DIMM (Kit of 2) 
  ფორმ-ფაქტორი: 288-pin DIMM 
  Rank / ორგანიზაცია: 1Rx8 
- DRAM ორგანიზაცია: 2G x 64-bit per module; eight 2G x 8-bit FBGA components per module 
- On-Die ECC: Yes 
- RGB განათება: No 
+ On-Die ECC: კი 
+ RGB განათება: არა 
  ფერი: Black 
  სიმაღლე: 34.9 mm (1.37 in), with heatsink 
- კონტაქტები: Gold 
- VDD: 1.1V typical 
- VDDQ: 1.1V typical 
- VPP: 1.8V typical 
- VDDSPD: 1.8V to 2.0V 
- Row Cycle Time (tRCmin): 48 ns 
- Refresh Time (tRFCmin): 295 ns 
- Row Active Time (tRASmin): 32 ns 
  სამუშაო ტემპერატურა: 0°C to +85°C 
  შენახვის ტემპერატურა: -55°C to +100°C 
- UL რეიტინგი: 94 V-0 
+ კონტაქტები: Gold 
  
-  თავსებადობა და შენიშვნა:  
- XMP/EXPO პროფილების ხელმისაწვდომობა და მაქსიმალური სიჩქარე დამოკიდებულია პროცესორისა და დედა დაფის მხარდაჭერაზე. საჭიროების შემთხვევაში შესაბამისი პროფილი BIOS/UEFI-დან უნდა გააქტიურდეს. 
- ოფიციალური Kingston Parts Search: https://www.kingston.com/en/memory/search?partid=KF556C36BBEK2-32 
- ოფიციალური Kingston datasheet: https://www.kingston.com/datasheets/KF556C36BBEK2-32.pdf",in stock,new,1720 GEL,https://ivago.ge/product/kingston-kf556c36bbek2-32/,https://ivago.ge/wp-content/uploads/2026/08/68b8339fa0181.png,Ivago,,operatiuli
+ მეხსიერების პროფილები 
+ 
+ JEDEC სტანდარტული პროფილი: DDR5-4800 CL40-39-39 @ 1.1V 
+ XMP პროფილი #1: DDR5-5600 CL36-38-38 @ 1.25V 
+ XMP პროფილი #2: DDR5-5200 CL40-40-40 @ 1.25V 
+ EXPO პროფილი #0: DDR5-5600 CL36-38-38 @ 1.25V 
+ EXPO პროფილი #1: DDR5-5200 CL40-40-40 @ 1.25V 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.kingston.com/datasheets/KF556C36BBEK2-32.pdf  
+ იხილეთ ასევე:  ოპერატიული  ·  Kingston",in stock,new,2145 GEL,https://ivago.ge/product/kingston-fury-32gb-kf556c36bbek2-32/,https://ivago.ge/wp-content/uploads/2026/12/Kingston-FURY-32GB-KF556C36BBEK2-32.png,Ivago,,operatiuli
 7523,Kingston KVR32N22D8/16WP,"Kingston ValueRAM 16GB DDR4 ოპერატიული მეხსიერება. მოდული გათვლილია 3200MT/s (DDR4-3200) სიჩქარეზე CL22 დაყოვნებით. ტესტირებული ტაიმინგებია 22-22-22, სამუშაო ძაბვა — 1.2V. მოდულის კონფიგურაცია: Non-ECC Unbuffered DIMM, 288-pin DIMM, 2Rx8. 
   ძირითადი მახასიათებლები:  
  
