@@ -80,7 +80,6 @@ id,title,description,availability,condition,price,link,image_link,brand,item_gro
   ოფიციალური მწარმოებლის საიტი:   https://www.kingston.com/en/ssd/nv3-nvme-pcie-ssd?partnum=snv3s%2F4t  
  იხილეთ ასევე:  SSD  ·  Kingston",in stock,new,1915 GEL,https://ivago.ge/product/kingston-nv3-4tb-m-2-2280-pcie-4-0-nvme-ssd-snv3s-4t/,https://ivago.ge/wp-content/uploads/2026/12/4-_ivago.jpg,Ivago,,ssd
 8451,Kingston NV3 2TB M.2 2280 PCIe 4.0 NVMe SSD - SNV3S/2T,"Kingston NV3 2TB M.2 2280 PCIe 4.0 NVMe SSD - SNV3S/2T — მახასიათებლები 
- SSD დისკის მოდელი და მახასიათებლები 
  
  მწარმოებელი: Kingston 
  მოდელი: SNV3S/2T 
@@ -100,7 +99,7 @@ id,title,description,availability,condition,price,link,image_link,brand,item_gro
  
  თავსებადობა და შენიშვნა 
  ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
-  ოფიციალური მწარმოებლის საიტი:   https://www.kingston.com/en/ssd/nv3-nvme-pcie-ssd?partnum=snv3s%2F2t  
+  ოფიციალური მწარმოებლის საიტი:   https://www.kingston.com/en/ssd/nv3-nvme-pcie-ssd?partnum=snv3s%2F2000g  
  იხილეთ ასევე:  SSD  ·  Kingston",in stock,new,1250 GEL,https://ivago.ge/product/kingston-nv3-2tb-m-2-2280-pcie-4-0-nvme-ssd-snv3s-2t/,https://ivago.ge/wp-content/uploads/2026/12/ivago-1.jpg,Ivago,,ssd
 8449,Kingston NV3 1TB M.2 2280 PCIe 4.0 NVMe SSD - SNV3S/1000G,"Kingston NV3 1TB M.2 2280 PCIe 4.0 NVMe SSD - SNV3S/1000G — მახასიათებლები 
  SSD დისკის მოდელი და მახასიათებლები 
@@ -1231,46 +1230,33 @@ id,title,description,availability,condition,price,link,image_link,brand,item_gro
  თავსებადობა და შენიშვნა 
  ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებზე. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
   ოფიციალური მწარმოებლის საიტი:   https://www.intel.com/content/www/us/en/products/sku/132223/intel-core-i312100f-processor-12m-cache-up-to-4-30-ghz/specifications.html",in stock,new,355 GEL,https://ivago.ge/product/intel-core-i3-12100f/,https://ivago.ge/wp-content/uploads/2026/09/Intel-Core-i3-12100F-2.png,Ivago,,protsesorebi
-8173,ASUS ROG Astral GeForce RTX 5080 16GB GDDR7 OC Edition,"ASUS ROG Astral GeForce RTX 5080 16GB GDDR7 OC Edition — ახალი პროდუქტი ივაგო (IVAGO)-ში კარგ ფასად. ხელმისაწვდომია განვადება, ოფიციალური გარანტია და სწრაფი მიწოდება საქართველოში. ნახე ფასი, ფოტოები და სრული ტექნიკური მახასიათებლები. 
- 
- 
- ძირითადი მახასიათებლები 
+8173,ASUS ROG Astral GeForce RTX 5080 16GB GDDR7 OC Edition,"ASUS ROG Astral GeForce RTX 5080 16GB GDDR7 OC Edition — მახასიათებლები 
  
  ვიდეო პროცესორი: NVIDIA GeForce RTX 5080 
- მეხსიერების ტიპი: 16GB GDDR7 
- მეხსიერება: 16GB GDDR7 
+ მეხსიერების ტიპი: GDDR7 
+ მეხსიერება: 16 GB 
  CUDA ბირთვები: 10752 
- მეხსიერების სალტე: PCI Express 5.0 
- მაქს. სიხშირე: 2790 MHz 
+ მეხსიერების ინტერფეისი: 256-bit 
+ მაქს. სიხშირე: 2790 MHz (OC) 
  ინტერფეისი: PCI Express 5.0 
+ ვიდეო გამომავალი: 2 × HDMI 2.1b, 3 × DisplayPort 2.1b 
  რეკომენდებული კვების ბლოკი: 850W 
  კვების კონექტორი: 1 x 16-pin 
- გრაფიკული პროცესორი: NVIDIA ® GeForce RTX™ 5080 
+ ზომები: 357.6 × 149.3 × 76 mm 
+ სტანდარტული Boost სიხშირე: 2760 MHz 
  AI Performance: 1801 TOPs 
- Bus Standard: PCI Express 5.0 
  OpenGL: OpenGL ® 4.6 
- ვიდეო მეხსიერება: 16GB GDDR7 
- 
- დამატებითი ტექნიკური მონაცემები 
- 
- Engine Clock: OC mode: 2790 MHz Default mode: 2760 MHz (Boost Clock) 
- Memory Speed: 30 Gbps 
- მეხსიერების ინტერფეისი: 256-bit 
- Resolution: Digital Max Resolution 7680 x 4320 
- Maximum Display Support: 4 
- NVlink/ Crossfire Support: არა 
- Software: ASUS GPU Tweak III & MuseTree & GeForce Game Ready Driver & Studio Driver: please download all software from the support site. 
+ მეხსიერების სიჩქარე: 30 Gbps 
+ მაქს. გარჩევადობა: 7680 x 4320 
+ მონიტორების მხარდაჭერა: 4 
+ NVlink / Crossfire Support: არა 
+ სლოტი: 3.8 სლოტი 
  AURA SYNC: ARGB 
- ROG Astral GeForce RTX™ 5080 16GB GDDR7 OC Edition - Tech Specs: The lowest price from 30 days before the promotion: 
- The lowest price from 30 days before the promotion:: Features Tech Specs Awards Gallery Support 
- ROG Astral GeForce RTX™ 5080 16GB GDDR7 OC Edition: ASUS estore price starting at Save The lowest price from 30 days before the promotion: Buy Now 
- ASUS estore price starting at Save The lowest price from 30 days before the promotion:: Buy Now 
- ASUS estore price starting at: Save The lowest price from 30 days before the promotion: 
- Yes x 3 (Native DisplayPort 2.1b): HDCP Support Yes (2.3) 
  
  თავსებადობა და შენიშვნა 
- ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებზე. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
-  ოფიციალური მწარმოებლის საიტი:   https://rog.asus.com/graphics-cards/graphics-cards/rog-astral/rog-astral-rtx5080-o16g-gaming/",in stock,new,10000 GEL,https://ivago.ge/product/asus-rog-astral-geforce-rtx-5080-16gb-gddr7-oc-edition/,https://ivago.ge/wp-content/uploads/2026/08/w800-19.png,Ivago,,video-barathebi
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://rog.asus.com/graphics-cards/graphics-cards/rog-astral/rog-astral-rtx5080-o16g-gaming/spec/  
+ იხილეთ ასევე:  ვიდეო ბარათები  ·  ASUS",in stock,new,10000 GEL,https://ivago.ge/product/asus-rog-astral-geforce-rtx-5080-16gb-gddr7-oc-edition/,https://ivago.ge/wp-content/uploads/2026/08/w800-19.png,Ivago,,video-barathebi
 8149,Intel Core Ultra 5 250KF Plus,"Intel Core Ultra 5 250KF Plus — ახალი პროდუქტი ივაგო (IVAGO)-ში კარგ ფასად. ხელმისაწვდომია განვადება, ოფიციალური გარანტია და სწრაფი მიწოდება საქართველოში. ნახე ფასი, ფოტოები და სრული ტექნიკური მახასიათებლები. 
  
  
@@ -1469,46 +1455,24 @@ id,title,description,availability,condition,price,link,image_link,brand,item_gro
  თავსებადობა და შენიშვნა 
  ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებზე. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
   ოფიციალური მწარმოებლის საიტი:   https://www.amd.com/en/products/processors/desktops/ryzen/7000-series/amd-ryzen-7-7800x3d.html",in stock,new,969 GEL,https://ivago.ge/product/amd-ryzen-7-7800x3d/,https://ivago.ge/wp-content/uploads/2026/09/AMD-Ryzen-7-7800X3D.png,Ivago,,protsesorebi
-8099,AMD Ryzen 5 8400F,"AMD Ryzen 5 8400F — ახალი პროდუქტი ივაგო (IVAGO)-ში კარგ ფასად. ხელმისაწვდომია განვადება, ოფიციალური გარანტია და სწრაფი მიწოდება საქართველოში. ნახე ფასი, ფოტოები და სრული ტექნიკური მახასიათებლები. 
- 
- 
- ძირითადი მახასიათებლები 
+8099,AMD Ryzen 5 8400F,"AMD Ryzen 5 8400F — მახასიათებლები 
  
  ბირთვები: 6 
  ნაკადები: 12 
  საბაზისო სიხშირე: 4.2 GHz 
- მაქს. სიხშირე: Up to 4.7 GHz 
- ქეში: 16 MB 
+ მაქს. სიხშირე: 4.7 GHz 
+ ქეში: 16 MB L3 
  სოკეტი: AM5 
  TDP: 65W 
  მეხსიერება: DDR5 
- PCI Express: 20 , 16 
- ინტეგრირებული გრაფიკა: Discrete Graphics Card Required 
- Desktop, Laptop and Workstation Processor Specifications: Full product specifications for AMD Ryzenâ¢, Ryzen PRO, AMD Athlonâ¢, and AMD legacy processors. View All 
- Server Processor Specifications: Full product specifications for AMD EPYCâ¢ and AMD legacy server processors. View All 
- Embedded Processor Specifications: Full product specifications for AMD EPYC Embedded, Ryzen Embedded and AMD legacy embedded products. View All 
- Accelerator Specifications: Full product specifications for AMD Instinctâ¢ products. View All 
- 
- დამატებითი ტექნიკური მონაცემები 
- 
- Desktop and Laptop Graphics Specifications: Full product specifications for AMD Radeonâ¢ products. View All 
- Workstation and Professional Graphics Specifications: Full product specifications for AMD PRO graphics and legacy workstation products. View All 
- Name: AMD Ryzenâ¢ 5 8400F 
- Family: Ryzen 
- Series: Ryzen 8000 Series 
- ფორმ-ფაქტორი: Desktops 
- Regional Availability: Global 
- Former Codename: Phoenix 
- Processor Architecture: Zen 4 
- of CPU Cores: 6 
- Multithreading (SMT): კი 
- of Threads: 12 
- Max. Boost Clock: Up to 4.7 GHz 
- Base Clock: 4.2 GHz 
+ PCI Express: PCI Express 4.0 
+ PCIe ხაზების რაოდენობა: სულ 20 ხაზი, მოწყობილობებისთვის 16 
+ ინტეგრირებული გრაფიკა: არ გააჩნია 
  
  თავსებადობა და შენიშვნა 
- ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებზე. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
-  ოფიციალური მწარმოებლის საიტი:   https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-5-8400f.html",in stock,new,350 GEL,https://ivago.ge/product/amd-ryzen-5-8400f/,https://ivago.ge/wp-content/uploads/2026/09/AMD-Ryzen-5-8400F.png,Ivago,,protsesorebi
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-5-8400f.html  
+ იხილეთ ასევე:  პროცესორები  ·  AMD",in stock,new,350 GEL,https://ivago.ge/product/amd-ryzen-5-8400f/,https://ivago.ge/wp-content/uploads/2026/09/AMD-Ryzen-5-8400F.png,Ivago,,protsesorebi
 8095,AMD Ryzen 5 7600X,"AMD Ryzen 5 7600X — ახალი პროდუქტი ივაგო (IVAGO)-ში კარგ ფასად. ხელმისაწვდომია განვადება, ოფიციალური გარანტია და სწრაფი მიწოდება საქართველოში. ნახე ფასი, ფოტოები და სრული ტექნიკური მახასიათებლები. 
  
  
@@ -1777,80 +1741,65 @@ id,title,description,availability,condition,price,link,image_link,brand,item_gro
  თავსებადობა და შენიშვნა 
  ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებზე. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
   ოფიციალური მწარმოებლის საიტი:   https://1stplayer.com/product/power-supply-ack-standard/",out of stock,new,155 GEL,https://ivago.ge/product/1stplayer-ack-ha-750ac2-750w-80plus-230v-eu-non-modular/,https://ivago.ge/wp-content/uploads/2026/08/0077440_1stplr-ha-750ac2.jpeg,Ivago,,kvebis-blokebi
-8039,ARCTIC FREEZER 36-S A-RGB BLACK ACFRE00198A BULK,"ARCTIC FREEZER 36-S A-RGB BLACK ACFRE00198A BULK — ახალი პროდუქტი ივაგო (IVAGO)-ში კარგ ფასად. ხელმისაწვდომია განვადება, ოფიციალური გარანტია და სწრაფი მიწოდება საქართველოში. ნახე ფასი, ფოტოები და სრული ტექნიკური მახასიათებლები. 
+8039,ARCTIC FREEZER 36-S A-RGB BLACK ACFRE00198A BULK,"ARCTIC FREEZER 36-S A-RGB BLACK ACFRE00198A BULK — მახასიათებლები 
  
- ARCTIC FREEZER 36-S A-RGB BLACK ACFRE00198A BULK არის Copper-იანი AIO ტიპის პროცესორის თხევადი გაგრილების სისტემა. 
- გაგრილების სისტემა 
-  რადიატორი:  Copper 
- ვენტილატორები 
-  ვენტილატორი:  600-3000 rpm 
-  ვენტილატორის სიჩქარე:  600-3000 rpm 
-  სტატიკური წნევა:  6.90 mm H 2 O 
-  ჰაერის ნაკადი:  77 cfm | 131 m 3 /h 
- ძირითადი მახასიათებლები 
-  მწარმოებელი:  ARCTIC 
-  მოდელი / PN:  ARCTIC FREEZER 36-S A-RGB BLACK ACFRE00198A BULK 
-  რადიატორი:  Copper 
-  ვენტილატორი:  600-3000 rpm 
-  ვენტილატორის სიჩქარე:  600-3000 rpm 
-  სტატიკური წნევა:  6.90 mm H 2 O 
-  ჰაერის ნაკადი:  77 cfm | 131 m 3 /h 
- თავსებადობა და შენიშვნა 
- ინსტალაციამდე გადაამოწმეთ კორპუსში შესაბამისი რადიატორის ზომის ადგილის არსებობა და პროცესორის სოკეტის მხარდაჭერა. 
-  ოფიციალური მწარმოებლის საიტი:   https://www.arctic.de/en/Freezer-36-S-A-RGB/Freezer-36-S-A-RGB",in stock,new,65 GEL,https://ivago.ge/product/arctic-freezer-36-s-a-rgb-black-acfre00198a-bulk/,https://ivago.ge/wp-content/uploads/2026/08/Freezer_36-S_A-RGB_Black_rainbow_g00.png,Ivago,,haerit-gagrileba
-8029,ARCTIC FREEZER 36-S BLACK ACFRE00196A,"ARCTIC FREEZER 36-S BLACK ACFRE00196A — ახალი პროდუქტი ივაგო (IVAGO)-ში კარგ ფასად. ხელმისაწვდომია განვადება, ოფიციალური გარანტია და სწრაფი მიწოდება საქართველოში. ნახე ფასი, ფოტოები და სრული ტექნიკური მახასიათებლები. 
- 
- ARCTIC FREEZER 36-S BLACK ACFRE00196A არის Copper-იანი AIO ტიპის პროცესორის თხევადი გაგრილების სისტემა. 
- გაგრილების სისტემა 
-  რადიატორი:  Copper 
- ვენტილატორები 
-  ვენტილატორი:  600-3000 rpm 
-  ვენტილატორის სიჩქარე:  600-3000 rpm 
-  სტატიკური წნევა:  6.9 mm H 2 O 
-  ჰაერის ნაკადი:  77 cfm | 131 m 3 /h 
- ძირითადი მახასიათებლები 
-  მწარმოებელი:  ARCTIC 
-  მოდელი / PN:  ARCTIC FREEZER 36-S BLACK ACFRE00196A 
-  რადიატორი:  Copper 
-  ვენტილატორი:  600-3000 rpm 
-  ვენტილატორის სიჩქარე:  600-3000 rpm 
-  სტატიკური წნევა:  6.9 mm H 2 O 
-  ჰაერის ნაკადი:  77 cfm | 131 m 3 /h 
- თავსებადობა და შენიშვნა 
- ინსტალაციამდე გადაამოწმეთ კორპუსში შესაბამისი რადიატორის ზომის ადგილის არსებობა და პროცესორის სოკეტის მხარდაჭერა. 
-  ოფიციალური მწარმოებლის საიტი:   https://www.arctic.de/en/Freezer-36-S-Black/ACFRE00196A",in stock,new,70 GEL,https://ivago.ge/product/arctic-freezer-36-s-black-acfre00196a/,https://ivago.ge/wp-content/uploads/2026/08/Freezer_36-S_Black_g00.png,Ivago,,haerit-gagrileba
-8020,ARCTIC FREEZER 36-S ACFRE00194A,"ARCTIC FREEZER 36-S ACFRE00194A — მახასიათებლები 
- 
- ტიპი: Tower CPU Air Cooler 
+ ტიპი: ჰაერით გაგრილება (Tower) 
  სოკეტები: Intel LGA 1851 / 1700; AMD AM5 / AM4 
  ქულერის ზომები: 126 x 88 x 156 mm 
- რადიატორის ბლოკი: Aluminium fins; copper direct-touch heatpipes 
- სითბური მილები: 6 mm copper heatpipes 
- ვენტილატორი: P12 Pro PST 
+ რადიატორის ბლოკი: ალუმინის ფირფიტები 
+ სითბური მილები: 4 × 6 მმ, სპილენძი 
+ ვენტილატორი: P12 Pro PST A-RGB, 120 მმ 
  ვენტილატორის სიჩქარე: 600 - 3000 RPM 
  ჰაერის ნაკადი: 77 CFM / 131 m³/h 
  სტატიკური წნევა: 6.90 mmH₂O 
- საკისრის ტიპი: Fluid Dynamic Bearing 
  კონექტორი: 4-Pin PWM 
- სიმძლავრე: 0.33 A / 12 V DC 
+ ძაბვა: 12 V DC 
+ დენის ძალა: 0.33 A 
  წონა: 685 g 
- Choose variant: Colour 
+ ფერი: Black 
  
- დამატებითი ტექნიკური მონაცემები 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.arctic.de/en/Freezer-36-S-A-RGB-Black/ACFRE00198A  
+ იხილეთ ასევე:  ჰაერით გაგრილება  ·  Arctic",in stock,new,65 GEL,https://ivago.ge/product/arctic-freezer-36-s-a-rgb-black-acfre00198a-bulk/,https://ivago.ge/wp-content/uploads/2026/08/Freezer_36-S_A-RGB_Black_rainbow_g00.png,Ivago,,haerit-gagrileba
+8029,ARCTIC FREEZER 36-S BLACK ACFRE00196A,"ARCTIC FREEZER 36-S BLACK ACFRE00196A — მახასიათებლები 
  
- Stable Mounting for Long-Therm Stabillity: The Contact Frame provides even mounting pressure, prevents CPU bending, and ensures optimal contact for lower thermal resistance and reliable long-term stability. 
- Fits More in Your Build: Its compact design is perfect for smaller cases, ensuring full compatibility with tall RAM modules and nearby components. 
- Even Distribution for Better Cooling: The staggered heatpipe layout ensures optimal heat transfer of the cooler to the fins, delivering uniform distribution and improved cooling performance. 
- Faster Cooling, Better Performance: Direct Touch heatpipes sit directly on the CPU IHS without any additional layers, ensuring faster heat transfer and lower temperatures. 
- Do you need help or product advice?: Our competent customer service is at your side with questions about our products, spare parts and in case of complaints. Support Support 
- A Warm Welcome!: Please select the desired delivery country first. 
- Fan Speed: 600-3000 rpm 
- Fan Bearing: Fluid Dynamic Bearing 
- Static Pressure: 6.90 mm H 2 O 
- Airflow: 77 cfm | 131 m 3 /h 
- Operating Ambient Temperature: 0-40 °C 
- ზომები: 126 (L) x 88 (W) x 156 (H) mm 
- 0dB below: 5 % 
+ ტიპი: ჰაერით გაგრილება (Tower) 
+ სოკეტები: Intel LGA 1851 / 1700; AMD AM5 / AM4 
+ ქულერის ზომები: 126 x 88 x 156 mm 
+ რადიატორის ბლოკი: ალუმინის ფირფიტები 
+ სითბური მილები: 4 × 6 მმ, სპილენძი 
+ ვენტილატორი: P12 Pro PST, 120 მმ 
+ ვენტილატორის სიჩქარე: 600 - 3000 RPM 
+ ჰაერის ნაკადი: 77 CFM / 131 m³/h 
+ სტატიკური წნევა: 6.90 mmH₂O 
+ კონექტორი: 4-Pin PWM 
+ ძაბვა: 12 V DC 
+ დენის ძალა: 0.33 A 
+ წონა: 685 g 
+ ფერი: Black 
+ GTIN: 4895265000980 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.arctic.de/en/Freezer-36-S-Black/ACFRE00196A  
+ იხილეთ ასევე:  ჰაერით გაგრილება  ·  Arctic",in stock,new,70 GEL,https://ivago.ge/product/arctic-freezer-36-s-black-acfre00196a/,https://ivago.ge/wp-content/uploads/2026/08/Freezer_36-S_Black_g00.png,Ivago,,haerit-gagrileba
+8020,ARCTIC FREEZER 36-S ACFRE00194A,"ARCTIC FREEZER 36-S ACFRE00194A — მახასიათებლები 
+ 
+ ტიპი: ჰაერით გაგრილება (Tower) 
+ სოკეტები: Intel LGA 1851 / 1700; AMD AM5 / AM4 
+ ქულერის ზომები: 126 x 88 x 156 mm 
+ რადიატორის ბლოკი: ალუმინის ფირფიტები 
+ სითბური მილები: 4 × 6 მმ, სპილენძი 
+ ვენტილატორი: P12 Pro PST, 120 მმ 
+ ვენტილატორის სიჩქარე: 600 - 3000 RPM 
+ ჰაერის ნაკადი: 77 CFM / 131 m³/h 
+ სტატიკური წნევა: 6.90 mmH₂O 
+ კონექტორი: 4-Pin PWM 
+ ძაბვა: 12 V DC 
+ დენის ძალა: 0.33 A 
+ წონა: 685 g 
+ GTIN: 4895265000966 
  
  თავსებადობა და შენიშვნა 
  ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
@@ -2723,48 +2672,29 @@ id,title,description,availability,condition,price,link,image_link,brand,item_gro
  
    
  ოფიციალური მწარმოებლის საიტი: https://www.msi.com/Motherboard/B760M-GAMING-PLUS-WIFI/Specification",in stock,new,450 GEL,https://ivago.ge/product/msi-b760m-gaming-plus-wifi/,https://ivago.ge/wp-content/uploads/2026/08/product_1697770219f31a9d623d8f4bf915eae1ce1891b12e-scaled.webp,Ivago,,deda-daphebi
-7637,MSI Z790 GAMING PLUS WIFI,"MSI Z790 GAMING PLUS WIFI არის MSI Intel Z790 ჩიფსეტზე დაფუძნებული დედა დაფა, LGA 1700 სოკეტით. მოდელი განკუთვნილია თანამედროვე desktop/gaming სისტემებისთვის და ტექნიკური მონაცემები აღებულია უშუალოდ ზუსტად ამ მოდელის მწარმოებლის ოფიციალური პროდუქტის/Specification გვერდიდან. 
- მეხსიერების ქვესისტემა: DDR5, მაქსიმუმ 256GB, 4 DIMM. 
- გაფართოების სლოტები: 3x PCI-E x16 slot 1x PCI-E x1 slot PCI_E1 Gen PCIe 5.0 supports up to x16 (From CPU) PCI_E2 Gen PCIe 3.0 supports up to x1 (From Chipset) PCI_E3 Gen PCIe 4.0 supports up to x4 (From Chipset) PCI_E4 Gen PCIe 3.0 supports up to x1 (From Chipset). 
- საცავის მხარდაჭერა: 4 x M.2. 
- ქსელური შესაძლებლობები: Intel ® 2.5Gbps LAN, Wi‑Fi 6E, Bluetooth 5.3. 
- ფორმ-ფაქტორი: ATX. 
-  ძირითადი მახასიათებლები:  
+7637,MSI Z790 GAMING PLUS WIFI,"MSI Z790 GAMING PLUS WIFI — მახასიათებლები 
  
  სოკეტი: LGA 1700 
  ჩიფსეტი: Intel Z790 
  მეხსიერების ტიპი: DDR5 
- მაქს. მეხსიერება: 256GB 
+ მაქს. მეხსიერება: 256 GB 
  RAM სლოტები: 4 DIMM 
+ PCI Express: PCIe 5.0 x16; 2 × PCIe 3.0 x1; PCIe 4.0 x4 
  M.2: 4 x M.2 
+ SATA: 6 × SATA 6 Gb/s 
  Wi‑Fi: Wi‑Fi 6E 
  Bluetooth: Bluetooth 5.3 
- LAN: Intel ® 2.5Gbps LAN 
+ LAN: Intel 2.5Gbps LAN 
  ფორმ-ფაქტორი: ATX 
- CPU: Support Intel® Core™ 14th/ 13th/ 12th Gen Processors, Intel® Pentium® Gold and Celeron® Processors LGA 1700 
- აუდიო: Realtek ® ALC897 Codec 7.1-Channel High Definition Audio 
- LED FEATURE: 4x EZ Debug LED 
- ოპერაციული სისტემა: Support for Windows ® 11 64-bit, Windows ® 10 64-bit 
- STABILITY & DIY FRIENDLY: Digital PWM Pre-installed I/O Shield 6-layer PCB with 2oz Thickened Copper Dual Power Connectors XL Clip PCIe Steel Armor 
- ENHANCED COOLING MODULE: Extended Heatsink M.2 Shield Frozr Pump Fan Support Heatsink with 7W/mK Thermal Pad 
- DIY 2.0 – INTEGRATING WITH THE SYSTEM ENVIRONMENT: Connect and synchronize with MSI coolers and cases with strategically positioned pin-header locations including a dedicated pump-fan header. 
- DIGITALL POWER DESIGN: A fully digital power design allows for faster and undistorted current delivery to the CPU at pin-point precision. 
- DOUBLE POWER CONNECTORS: The 8-pin and 4-pin connectors deliver adequate power even for an overclocked multi-core CPU. 
- CORE BOOST: Premium layout not only support the multi-core CPU, also create the perfect conditions for your CPU overclocking. 
- LIGHTNING GEN 5 PCI-E: Doubling over the previous generation, the bandwidth of a x16 interface can reach 128GB/s. 
- 4x: 64 Gbps 
+ თავსებადი პროცესორები: Intel Core 14th/ 13th/ 12th Gen Processors, Intel Pentium Gold and Celeron Processors 
+ PCIe სლოტები (ფიზიკური ფორმატი): 3 × x16; 1 × x1 
+ აუდიო: Realtek ALC897 Codec 7.1-Channel High Definition Audio 
+ დიაგნოსტიკური ინდიკატორები: 4x EZ Debug LED 
  
-  დამატებითი ტექნიკური მონაცემები:  
- 
- 6x: 6 Gbps 
- XMP: Choose from a preset XMP profile and automatically overclock compatible DDR memory. 
- VMD (Volume Management Device): Enable direct control and management of NVMe SSDs from the PCIe bus without additional hardware adaptors. 
- M-FLASH: Conveniently flash or upgrade the BIOS in a few minutes from the CMOS Setup Utility. 
- HARDWARE MONITOR: Get immediate access to your critical hardware information in real-time including temperature, memory capacity, clock speed, and voltage. 
- MEMORY TRY IT: Get extreme speed out of your system memory and get more performance. 
- 
-   
- ოფიციალური მწარმოებლის საიტი: https://www.msi.com/Motherboard/Z790-GAMING-PLUS-WIFI/Specification",in stock,new,715 GEL,https://ivago.ge/product/msi-z790-gaming-plus-wifi/,https://ivago.ge/wp-content/uploads/2026/08/product_1691472258528b763d422bfb5cebe788258bcc10d4.webp,Ivago,,deda-daphebi
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.msi.com/Motherboard/Z790-GAMING-PLUS-WIFI/specification/  
+ იხილეთ ასევე:  დედა დაფები  ·  MSI",in stock,new,715 GEL,https://ivago.ge/product/msi-z790-gaming-plus-wifi/,https://ivago.ge/wp-content/uploads/2026/08/product_1691472258528b763d422bfb5cebe788258bcc10d4.webp,Ivago,,deda-daphebi
 7617,Kingston KF556C36BWEA-32,"Kingston FURY Beast RGB 32GB DDR5 ოპერატიული მეხსიერება. მოდული გათვლილია 5600MT/s სიჩქარეზე CL36 დაყოვნებით. ტესტირებული ტაიმინგებია 36-38-38, სამუშაო ძაბვა — 1.25V. მხარდაჭერილია AMD EXPO / Intel XMP. მოდულის კონფიგურაცია: 288-pin DIMM, 2RX8. მოდელს აქვს RGB განათება. 
   ძირითადი მახასიათებლები:  
  
@@ -4113,6 +4043,8 @@ Top: 280 / 360 / 420 მმ Side: 280 / 360 / 420 მმ Bottom: 280 / 360 მ�
  სოკეტი: AM5 
  ჩიფსეტი: AMD X870E 
  მეხსიერების ტიპი: DDR5 
+ მაქს. მეხსიერება: 256GB 
+ RAM სლოტები: 4 DIMM 
  M.2: 5 x M.2 
  Wi‑Fi: Wi‑Fi 7 
  LAN: 1 x Intel ® 2.5Gb Ethernet 1 x Realtek 5Gb Ethernet ASUS LANGuard 
@@ -4120,17 +4052,11 @@ Top: 280 / 360 / 420 მმ Side: 280 / 360 / 420 მმ Bottom: 280 / 360 მ�
  BIOS: 256Mb Flash ROM, UEFI AMI BIOS 
  Manageability: WOL by PME, PXE 
  ოპერაციული სისტემა: Windows ® 11 
- ROG CROSSHAIR X870E HERO - Tech Specs The lowest price from 30 days before the promotion:: The lowest price from 30 days before the promotion: Features Tech Specs Awards Gallery Support 
- ROG CROSSHAIR X870E HERO - Tech Specs: The lowest price from 30 days before the promotion: 
- The lowest price from 30 days before the promotion:: Features Tech Specs Awards Gallery Support 
- ROG CROSSHAIR X870E HERO: ASUS estore price starting at Save The lowest price from 30 days before the promotion: Buy Now 
- ASUS estore price starting at Save The lowest price from 30 days before the promotion:: Buy Now 
- ASUS estore price starting at: Save The lowest price from 30 days before the promotion: 
  
  თავსებადობა და შენიშვნა 
  ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
   ოფიციალური მწარმოებლის საიტი:   https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x870e-hero/spec/  
- იხილეთ ასევე:  დედა დაფები",in stock,new,2030 GEL,https://ivago.ge/product/asus-rog-crosshair-x870e-hero/,https://ivago.ge/wp-content/uploads/2026/04/1.webp,Ivago,,deda-daphebi
+ იხილეთ ასევე:  დედა დაფები  ·  ASUS",in stock,new,2030 GEL,https://ivago.ge/product/asus-rog-crosshair-x870e-hero/,https://ivago.ge/wp-content/uploads/2026/04/1.webp,Ivago,,deda-daphebi
 6912,Samsung 990 PRO 4TB,"With 4 TB capacity you have ample space for storing millions of images, hundreds of hours of video or for music lovers, up to a million songs 
  256-bit AES encryption to protect your precious and valuable data from unauthorized access 
  With the stunning reading speed of 7450 MB/s, get faster boot times and improved overall computing performance 
@@ -4185,45 +4111,41 @@ Top: 280 / 360 / 420 მმ Side: 280 / 360 / 420 მმ Bottom: 280 / 360 მ�
  სოკეტი: AM5 
  ჩიფსეტი: AMD X870E 
  მეხსიერების ტიპი: DDR5 
+ მაქს. მეხსიერება: 128GB 
+ RAM სლოტები: 2 DIMM 
+ M.2: 5 x M.2 
  Wi‑Fi: Wi‑Fi 7 
  LAN: 1 x Realtek 5Gb Ethernet ASUS LANGuard 
  ფორმ-ფაქტორი: ATX 
  BIOS: 2 x 256 Mb Flash ROM, UEFI AMI BIOS 
  Manageability: WOL by PME 
  ოპერაციული სისტემა: Windows 11 (22H2 & later) 
- ROG CROSSHAIR X870E APEX - Tech Specs The lowest price from 30 days before the promotion:: The lowest price from 30 days before the promotion: Features Tech Specs Awards Gallery Support 
- ROG CROSSHAIR X870E APEX - Tech Specs: The lowest price from 30 days before the promotion: 
- The lowest price from 30 days before the promotion:: Features Tech Specs Awards Gallery Support 
- ROG CROSSHAIR X870E APEX: ASUS estore price starting at Save The lowest price from 30 days before the promotion: Buy Now 
- ASUS estore price starting at Save The lowest price from 30 days before the promotion:: Buy Now 
- ASUS estore price starting at: Save The lowest price from 30 days before the promotion: 
  
+ ხუთი M.2 სლოტიდან სამი დედაპლატაზეა, ორი კი დამატებით DIMM.2 ბარათზე. 
  თავსებადობა და შენიშვნა 
  ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
   ოფიციალური მწარმოებლის საიტი:   https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x870e-apex/spec/  
- იხილეთ ასევე:  დედა დაფები",in stock,new,2040 GEL,https://ivago.ge/product/asus-rog-crosshair-x870e-apex/,https://ivago.ge/wp-content/uploads/2026/01/1-39.webp,Ivago,,deda-daphebi
+ იხილეთ ასევე:  დედა დაფები  ·  ASUS",in stock,new,2040 GEL,https://ivago.ge/product/asus-rog-crosshair-x870e-apex/,https://ivago.ge/wp-content/uploads/2026/01/1-39.webp,Ivago,,deda-daphebi
 6838,Asus ROG CROSSHAIR X870E EXTREME,"Asus ROG CROSSHAIR X870E EXTREME — მახასიათებლები 
  
  სოკეტი: AM5 
  ჩიფსეტი: AMD X870E 
  მეხსიერების ტიპი: DDR5 
+ მაქს. მეხსიერება: 256GB 
+ RAM სლოტები: 4 DIMM 
+ M.2: 5 x M.2 
  Wi‑Fi: Wi‑Fi 7 
  LAN: 1 x Realtek 5Gb Ethernet 1 x Marvell ® AQtion 10Gb Ethernet ASUS LANGuard 
  ფორმ-ფაქტორი: E-ATX 
  BIOS: 2 x 256 Mb Flash ROM, UEFI AMI BIOS 
  Manageability: WOL by PME 
  ოპერაციული სისტემა: Windows ® 11 
- ROG CROSSHAIR X870E EXTREME - Tech Specs The lowest price from 30 days before the promotion:: The lowest price from 30 days before the promotion: Features Tech Specs Awards Gallery Support 
- ROG CROSSHAIR X870E EXTREME - Tech Specs: The lowest price from 30 days before the promotion: 
- The lowest price from 30 days before the promotion:: Features Tech Specs Awards Gallery Support 
- ROG CROSSHAIR X870E EXTREME: ASUS estore price starting at Save The lowest price from 30 days before the promotion: Buy Now 
- ASUS estore price starting at Save The lowest price from 30 days before the promotion:: Buy Now 
- ASUS estore price starting at: Save The lowest price from 30 days before the promotion: 
  
+ ხუთი M.2 სლოტიდან სამი დედაპლატაზეა, ორი კი დამატებით DIMM.2 ბარათზე. 
  თავსებადობა და შენიშვნა 
  ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
   ოფიციალური მწარმოებლის საიტი:   https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x870e-extreme/spec/  
- იხილეთ ასევე:  დედა დაფები",out of stock,new,3710 GEL,https://ivago.ge/product/asus-rog-crosshair-x870e-extreme/,https://ivago.ge/wp-content/uploads/2026/01/1-38.webp,Ivago,,deda-daphebi
+ იხილეთ ასევე:  დედა დაფები  ·  ASUS",out of stock,new,3710 GEL,https://ivago.ge/product/asus-rog-crosshair-x870e-extreme/,https://ivago.ge/wp-content/uploads/2026/01/1-38.webp,Ivago,,deda-daphebi
 6827,Asus X870 MAX GAMING WIFI7,"Ready for Advanced AI PC: Designed for the future of AI computing, with the power and connectivity needed for demanding AI applications  
   AMD AM5 Socket: Ready for AMD Socket AM5 for AMD Ryzen 9000 & 8000 & 7000 Series Desktop Processors  
   Enhanced Power Solution: 12+2+1 80A DrMOS power stages, 8-layer PCB, ProCool connectors, alloy chokes and durable capacitors for stable power delivery  
@@ -4501,11 +4423,23 @@ PCI Express 5.0 x16",out of stock,new,4850 GEL,https://ivago.ge/product/zotac-gr
  1 x HDMI 2.1b 3 x DisplayPort 2.1b 
  4608 Cores CUDA Cores 
  PCI Express 5.0 x8",out of stock,new,2010 GEL,https://ivago.ge/product/zotac-graphic-adapter-geforce-rtx-5060-ti-16gb-gddr7-twin-edge-oc-white-edition/,https://ivago.ge/wp-content/uploads/2026/01/1-4.jpg,Ivago,,video-barathebi
-6429,ZOTAC Graphic Adapter GeForce RTX 5060 Ti 16GB GDDR7 Twin Edge,"8GB 128-Bit GDDR7 
- Boost Clock 2572 MHz 
- 1 x HDMI 2.1b 3 x DisplayPort 2.1b 
- 4608 Cores CUDA Cores 
- PCI Express 5.0 x8",out of stock,new,1790 GEL,https://ivago.ge/product/zotac-graphic-adapter-geforce-rtx-5060-ti-16gb-gddr7-twin-edge/,https://ivago.ge/wp-content/uploads/2026/01/1-3.jpg,Ivago,,video-barathebi
+6429,ZOTAC Graphic Adapter GeForce RTX 5060 Ti 16GB GDDR7 Twin Edge,"ZOTAC Graphic Adapter GeForce RTX 5060 Ti 16GB GDDR7 Twin Edge — მახასიათებლები 
+ 
+ ვიდეო პროცესორი: NVIDIA GeForce RTX 5060 Ti 
+ მეხსიერების ტიპი: GDDR7 
+ მეხსიერება: 16 GB 
+ CUDA ბირთვები: 4608 
+ მეხსიერების ინტერფეისი: 128-bit 
+ მაქს. სიხშირე: 2572 MHz 
+ ინტერფეისი: PCI Express 5.0 
+ ვიდეო გამომავალი: 3 x DisplayPort 2.1b, 1 x HDMI 2.1b 
+ კვების კონექტორი: 1 x 8-pin 
+ მეხსიერების სიჩქარე: 28 Gbps 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.zotac.com/download/mediadrivers/External/GraphicsCard/5060Ti/Brochure/ZT-B50620E-10M-brochure.pdf  
+ იხილეთ ასევე:  ვიდეო ბარათები  ·  Zotac",out of stock,new,1790 GEL,https://ivago.ge/product/zotac-graphic-adapter-geforce-rtx-5060-ti-16gb-gddr7-twin-edge/,https://ivago.ge/wp-content/uploads/2026/01/1-3.jpg,Ivago,,video-barathebi
 6423,MSI Graphic card GeForce RTX 5060 Ti 16GB GDDR7 VENTUS 2X OC PLUS,"16GB 128-Bit GDDR7 
  1 x HDMI 2.1b 3 x DisplayPort 2.1b 
  4608 Cores CUDA Cores 
@@ -4536,7 +4470,7 @@ PCI Express 5.0 x16",out of stock,new,4850 GEL,https://ivago.ge/product/zotac-gr
  Metal Backplate, 8-pin PCIe power connector 
  3 x DisplayPort 2.1b, 1 x HDMI 2.1b, 8K Ready, 4 Display Ready, HDCP 2.3, VR Ready 
  Boost Clock 2527 MHz",in stock,new,1630 GEL,https://ivago.ge/product/zotac-graphic-adapter-geforce-rtx-5060-8gb-gddr7-twin-edge/,https://ivago.ge/wp-content/uploads/2026/01/7-2.jpg,Ivago,,video-barathebi
-6376,ASUS Graphic Card GeForce RTX 5060 8GB GDDR6 OC TUF-RTX5060-O8G-GAMING,"ASUS Graphic Card GeForce RTX 5060 8GB GDDR6 OC TUF-RTX5060-O8G-GAMING — მახასიათებლები 
+6376,ASUS Graphic Card GeForce RTX 5060 8GB GDDR7 OC TUF-RTX5060-O8G-GAMING,"ASUS Graphic Card GeForce RTX 5060 8GB GDDR7 OC TUF-RTX5060-O8G-GAMING — მახასიათებლები 
  
  ვიდეო პროცესორი: NVIDIA GeForce RTX 5060 
  მეხსიერების ტიპი: GDDR7 
@@ -4555,7 +4489,7 @@ PCI Express 5.0 x16",out of stock,new,4850 GEL,https://ivago.ge/product/zotac-gr
  
  დამატებითი ტექნიკური მონაცემები 
  
- მაქს. გაფართოება: 7680 x 4320 
+ მაქს. გარჩევადობა: 7680 x 4320 
  მონიტორების მხარდაჭერა: 4 
  NVlink / Crossfire Support: არა 
  სლოტი: 3.1 სლოტი 
@@ -4564,7 +4498,7 @@ PCI Express 5.0 x16",out of stock,new,4850 GEL,https://ivago.ge/product/zotac-gr
  თავსებადობა და შენიშვნა 
  ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
   ოფიციალური მწარმოებლის საიტი:   https://www.asus.com/motherboards-components/graphics-cards/tuf-gaming/tuf-rtx5060-o8g-gaming/techspec/  
- იხილეთ ასევე:  ვიდეო ბარათები",out of stock,new,1410 GEL,https://ivago.ge/product/asus-graphic-card-geforce-rtx-5060-8gb-gddr6-oc-tuf-rtx5060-o8g-gaming/,https://ivago.ge/wp-content/uploads/2026/01/10-4.webp,Ivago,,video-barathebi
+ იხილეთ ასევე:  ვიდეო ბარათები  ·  ASUS",out of stock,new,1410 GEL,https://ivago.ge/product/asus-graphic-card-geforce-rtx-5060-8gb-gddr6-oc-tuf-rtx5060-o8g-gaming/,https://ivago.ge/wp-content/uploads/2026/01/10-4.webp,Ivago,,video-barathebi
 6370,MSI Graphic card GeForce RTX 5060 8GB GDDR7 GAMING OC,"8GB 128-Bit GDDR7 
  Boost Clock 2625 MHz 
  1 x HDMI 2.1b 3 x DisplayPort 2.1b 
