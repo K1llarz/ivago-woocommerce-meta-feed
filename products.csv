@@ -2549,129 +2549,75 @@ id,title,description,availability,condition,price,link,image_link,brand,item_gro
  
    
  ოფიციალური მწარმოებლის საიტი: https://www.msi.com/Liquid-Cooling/MAG-CORELIQUID-M240/Specification",in stock,new,270 GEL,https://ivago.ge/product/msi-mag-coreliquid-m240/,https://ivago.ge/wp-content/uploads/2026/08/product_17289618436d3588a270706c155e8a6b3bd6412137.webp,Ivago,,sitxit-gagrileba
-7672,MSI PRO Z890-S WIFI,"MSI PRO Z890-S WIFI არის MSI Intel Z890 ჩიფსეტზე დაფუძნებული დედა დაფა, LGA 1851 სოკეტით. მოდელი განკუთვნილია თანამედროვე desktop/gaming სისტემებისთვის და ტექნიკური მონაცემები აღებულია უშუალოდ ზუსტად ამ მოდელის მწარმოებლის ოფიციალური პროდუქტის/Specification გვერდიდან. 
- მეხსიერების ქვესისტემა: DDR5, მაქსიმუმ 256GB, 4 DIMM. 
- გაფართოების სლოტები: 4x PCI-E x16 slotPCI_E1 Gen PCIe 5.0 supports up to x16 (From CPU) PCI_E2 Gen PCIe 3.0 supports up to x1 (From Chipset) PCI_E3 Gen PCIe 4.0 supports up to x4 (From Chipset) PCI_E4 Gen PCIe 4.0 supports up to x4 (From CPU). 
- საცავის მხარდაჭერა: 3 x M.2. 
- ქსელური შესაძლებლობები: Realtek ® 8125D 2.5Gbps LAN, Wi‑Fi 7, Bluetooth 5.4. 
- ფორმ-ფაქტორი: ATX. 
-  ძირითადი მახასიათებლები:  
+7672,MSI PRO Z890-S WIFI,"MSI PRO Z890-S WIFI — მახასიათებლები 
  
  სოკეტი: LGA 1851 
  ჩიფსეტი: Intel Z890 
  მეხსიერების ტიპი: DDR5 
- მაქს. მეხსიერება: 256GB 
+ მაქს. მეხსიერება: 256 GB 
  RAM სლოტები: 4 DIMM 
+ PCI Express: PCIe 5.0 x16; PCIe 3.0 x1; 2 × PCIe 4.0 x4 
  M.2: 3 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
  Wi‑Fi: Wi‑Fi 7 
  Bluetooth: Bluetooth 5.4 
- LAN: 2.5Gbps LAN 
- USB / Thunderbolt: 4x USB 2.0 (Front)6x USB 5Gbps Type A (Rear)2x USB 5Gbps Type A (Front)1x USB 20Gbps Type C (Rear)1x USB 20Gbps Type C (Front) 
+ LAN: Realtek 8125D 2.5Gbps LAN 
  ფორმ-ფაქტორი: ATX 
- CPU: Supports Intel® Core™ Ultra Processors (Series 2) LGA 1851 
- აუდიო: Realtek ® ALC897 Codec 7.1-Channel High Definition Audio 
- USB: 4x USB 2.0 (Front)6x USB 5Gbps Type A (Rear)2x USB 5Gbps Type A (Front)1x USB 20Gbps Type C (Rear)1x USB 20Gbps Type C (Front) 
- LAN: Realtek ® 8125D 2.5Gbps LAN 
- LED FEATURE: 4x EZ Debug LED 
- BACK PANEL PORTS: DisplayPort USB 5Gbps Type-A 2.5G LAN Wi-Fi / Bluetooth Audio Connectors HDMI™ Thunderbolt™ 4 40Gbps (Type-C) USB 20Gbps Type-C USB 5Gbps Type-A 
- ოპერაციული სისტემა: Support for Windows ® 11 64-bit 
- EXCLUSIVE FEATURES: 2x 8 Pin Power Connectors Digital PWM Pre-installed I/O Shield PCIe Supplemental Power EZ Conn Design 
- HIGH-SPEED TRANSMISSION: Thunderbolt 4 2.5G Network Solution Latest Wi-Fi 7 DDR5 Support Lightning Gen 5 
- PREMIUM THERMAL SOLUTIONS: 7W/mK MOSFET Thermal Pads Extended Heatsink M.2 Shield Frozr Pump Fan Support 
- AI Engine: provides several categories for you to sync the applications you want to perform and automatically optimizing them to create a comfortable environment. 
+ თავსებადი პროცესორები: Supports Intel Core Ultra Processors (Series 2) 
+ PCIe სლოტები (ფიზიკური ფორმატი): 4 × x16 
+ აუდიო: Realtek ALC897 Codec 7.1-Channel High Definition Audio 
+ დიაგნოსტიკური ინდიკატორები: 4x EZ Debug LED 
  
-  დამატებითი ტექნიკური მონაცემები:  
- 
- AI LAN MANAGER: optimizes networking performance and minimizes latency, providing a seamless online experience. 
- Frozr AI Cooling: automatically adjusts fan duty to make sure the system stays in cool, stable and high performance. 
- CREATION BOOST: One-click CPU overclock automatically optimizes your CPU performance, instantly tuning it to the best possible level. 
- XMP: Choose from preset XMP profiles to automatically overclock compatible DDR memory for optimal performance. 
- 12: PHASES 
- DIY 2.0 – INTEGRATING WITH THE SYSTEM ENVIRONMENT: Connect and synchronize with MSI coolers and cases with strategically positioned pin-header locations including a dedicated pump-fan header. 
- 
-   
- ოფიციალური მწარმოებლის საიტი: https://www.msi.com/Motherboard/PRO-Z890-S-WIFI/Specification",in stock,new,860 GEL,https://ivago.ge/product/msi-pro-z890-s-wifi/,https://ivago.ge/wp-content/uploads/2026/08/product_1728452058671efc81082516327ad1a829a2d36dc8.webp,Ivago,,deda-daphebi
-7663,MSI B860M GAMING PLUS WIFI,"MSI B860M GAMING PLUS WIFI არის MSI Intel B860 ჩიფსეტზე დაფუძნებული დედა დაფა, LGA 1851 სოკეტით. მოდელი განკუთვნილია თანამედროვე desktop/gaming სისტემებისთვის და ტექნიკური მონაცემები აღებულია უშუალოდ ზუსტად ამ მოდელის მწარმოებლის ოფიციალური პროდუქტის/Specification გვერდიდან. 
- მეხსიერების ქვესისტემა: DDR5, მაქსიმუმ 256GB, 4 DIMM. 
- გაფართოების სლოტები: 4x PCI-E x16 slotPCI_E1 Gen PCIe 5.0 supports up to x16 (From CPU) PCI_E2 Gen PCIe 4.0 supports up to x1 (From Chipset) PCI_E3 Gen PCIe 4.0 supports up to x1 (From Chipset) PCI_E4 Gen PCIe 4.0 supports up to x4 (From Chipset). 
- საცავის მხარდაჭერა: 3 x M.2. 
- ქსელური შესაძლებლობები: Intel ® Killer™ E5000 5Gbps LAN, Wi‑Fi 7, Bluetooth 5.4. 
- ფორმ-ფაქტორი: mATX. 
-  ძირითადი მახასიათებლები:  
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.msi.com/Motherboard/PRO-Z890-S-WIFI/Specification  
+ იხილეთ ასევე:  დედა დაფები  ·  MSI",in stock,new,860 GEL,https://ivago.ge/product/msi-pro-z890-s-wifi/,https://ivago.ge/wp-content/uploads/2026/08/product_1728452058671efc81082516327ad1a829a2d36dc8.webp,Ivago,,deda-daphebi
+7663,MSI B860M GAMING PLUS WIFI,"MSI B860M GAMING PLUS WIFI — მახასიათებლები 
  
  სოკეტი: LGA 1851 
  ჩიფსეტი: Intel B860 
  მეხსიერების ტიპი: DDR5 
- მაქს. მეხსიერება: 256GB 
+ მაქს. მეხსიერება: 256 GB 
  RAM სლოტები: 4 DIMM 
+ PCI Express: PCIe 5.0 x16; 2 × PCIe 4.0 x1; PCIe 4.0 x4 
  M.2: 3 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
  Wi‑Fi: Wi‑Fi 7 
  Bluetooth: Bluetooth 5.4 
- LAN: 5Gbps LAN 
+ LAN: Intel Killer E5000 5Gbps LAN 
  ფორმ-ფაქტორი: mATX 
- CPU: Supports Intel® Core™ Ultra Processors (Series 2) LGA 1851 
- აუდიო: Realtek ® ALC897 Codec 7.1-Channel High Definition Audio 
- RAID: Supports RAID 0, RAID 1, RAID 5 and RAID 10 for SATA storage devices 
- LAN: Intel ® Killer™ E5000 5Gbps LAN 
- LED FEATURE: 4x EZ Debug LED 
- ოპერაციული სისტემა: Support for Windows ® 11 64-bit 
- AI Engine: provides several categories for you to sync the applications you want to perform and automatically optimizing them to create a comfortable environment. 
- AI LAN MANAGER: optimizes networking performance and minimizes latency, providing a seamless online experience. 
- Frozr AI Cooling: automatically adjusts fan duty to make sure the system stays in cool, stable and high performance. 
- MORE FOR DIY FRIENDLY: Restore the BIOS to the default settings – helpful in 99% of the cases to successfully boot again. 
- XMP: Choose from preset XMP profiles to automatically overclock compatible DDR memory for optimal performance. 
- 12: PHASES 
+ თავსებადი პროცესორები: Supports Intel Core Ultra Processors (Series 2) 
+ PCIe სლოტები (ფიზიკური ფორმატი): 4 × x16 
+ აუდიო: Realtek ALC897 Codec 7.1-Channel High Definition Audio 
+ დიაგნოსტიკური ინდიკატორები: 4x EZ Debug LED 
  
-  დამატებითი ტექნიკური მონაცემები:  
- 
- DIY 2.0 – INTEGRATING WITH THE SYSTEM ENVIRONMENT: Connect and synchronize with MSI coolers and cases with strategically positioned pin-header locations including a dedicated pump-fan header. 
- FOR LIQUID COOLER: 3A power deliver / Supports auto-detect 
- FOR SYSTEM FAN: Supports auto-detect 
- EXCLUSIVE EZ CONN. - JAF_1: 2A power deliver(fan) / Supports dedicate MSI PC components. Lean more 
- Multiple Profiles: Save up to 5 profiles for multiple occasions 
- Smart Fan: Allow users to change the temperature curve with the 4 dots provided 
- 
-   
- ოფიციალური მწარმოებლის საიტი: https://www.msi.com/Motherboard/B860M-GAMING-PLUS-WIFI/Specification",in stock,new,660 GEL,https://ivago.ge/product/b860m-gaming-plus-wifi/,https://ivago.ge/wp-content/uploads/2026/08/product_1736156070c11faa312089b39c645133769a1b56a0.webp,Ivago,,deda-daphebi
-7652,MSI B760M GAMING PLUS WIFI,"MSI B760M GAMING PLUS WIFI არის MSI Intel B760 ჩიფსეტზე დაფუძნებული დედა დაფა, LGA 1700 სოკეტით. მოდელი განკუთვნილია თანამედროვე desktop/gaming სისტემებისთვის და ტექნიკური მონაცემები აღებულია უშუალოდ ზუსტად ამ მოდელის მწარმოებლის ოფიციალური პროდუქტის/Specification გვერდიდან. 
- მეხსიერების ქვესისტემა: DDR5, მაქსიმუმ 256GB, 4 DIMM. 
- გაფართოების სლოტები: 2x PCI-E x16 slot 1x PCI-E x1 slot PCI_E1 Gen PCIe 4.0 supports up to x16 (From CPU) PCI_E2 Gen PCIe 3.0 supports up to x1 (From Chipset) PCI_E3 Gen PCIe 4.0 supports up to x4 (From Chipset). 
- საცავის მხარდაჭერა: 2 x M.2. 
- ქსელური შესაძლებლობები: Realtek ® RTL8125BG 2.5G LAN, Wi‑Fi 6E, Bluetooth 5.3. 
- ფორმ-ფაქტორი: mATX. 
-  ძირითადი მახასიათებლები:  
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.msi.com/Motherboard/B860M-GAMING-PLUS-WIFI/Specification  
+ იხილეთ ასევე:  დედა დაფები  ·  MSI",in stock,new,660 GEL,https://ivago.ge/product/b860m-gaming-plus-wifi/,https://ivago.ge/wp-content/uploads/2026/08/product_1736156070c11faa312089b39c645133769a1b56a0.webp,Ivago,,deda-daphebi
+7652,MSI B760M GAMING PLUS WIFI,"MSI B760M GAMING PLUS WIFI — მახასიათებლები 
  
  სოკეტი: LGA 1700 
  ჩიფსეტი: Intel B760 
  მეხსიერების ტიპი: DDR5 
- მაქს. მეხსიერება: 256GB 
+ მაქს. მეხსიერება: 256 GB 
  RAM სლოტები: 4 DIMM 
+ PCI Express: PCIe 4.0 x16; PCIe 3.0 x1; PCIe 4.0 x4 
  M.2: 2 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
  Wi‑Fi: Wi‑Fi 6E 
  Bluetooth: Bluetooth 5.3 
- LAN: Realtek ® RTL8125BG 2.5G LAN 
+ LAN: Realtek RTL8125BG 2.5G LAN 
  ფორმ-ფაქტორი: mATX 
- CPU: Support Intel® Core™ 14th/ 13th/ 12th Gen Processors, Intel® Pentium® Gold and Celeron® Processors LGA 1700 
- აუდიო: Realtek ® ALC897 Codec 7.1-Channel High Definition Audio 
- RAID: Supports RAID 0, RAID 1, RAID 5 and RAID 10 for SATA storage devices 
- LED FEATURE: 4x EZ Debug LED 
- ოპერაციული სისტემა: Support for Windows ® 11 64-bit, Windows ® 10 64-bit 
- STABILITY & DIY FRIENDLY: Core Boost Technology 12+1 Duet Rail Power System with P-PAK Steel Armor 
- ENHANCED COOLING MODULE: Extended Heatsink M.2 Shield Frozr Pump Fan Support Heatsink with 7W/mK Thermal Pad 
- DIGITALL POWER DESIGN: A fully digital power design allows for faster and undistorted current delivery to the CPU at pin-point precision. 
- DOUBLE POWER CONNECTORS: The 8-pin and 4-pin connectors deliver adequate power even for an overclocked multi-core CPU. 
- CORE BOOST: Premium layout not only support the multi-core CPU, also create the perfect conditions for your CPU overclocking. 
- LIGHTNING GEN 4 PCI-E: Doubling over the previous generation, the bandwidth of a x16 interface can reach 64GB/s. 
- 2x: 64 Gbps 
+ თავსებადი პროცესორები: Intel Core 14th/ 13th/ 12th Gen Processors, Intel Pentium Gold and Celeron Processors 
+ PCIe სლოტები (ფიზიკური ფორმატი): 2 × x16; 1 × x1 
+ აუდიო: Realtek ALC897 Codec 7.1-Channel High Definition Audio 
+ დიაგნოსტიკური ინდიკატორები: 4x EZ Debug LED 
  
-  დამატებითი ტექნიკური მონაცემები:  
- 
- 4x: 6 Gbps 
- Audio boost: HIGH DEFINITION AUDIO PROCESSOR HIGH QUALITY AUDIO CAPACITORS HIGH QUALITY AUDIO JACKS ISOLATED AUDIO SIGNAL DE-POP PROTECTION 
- HIGH-BANDWIDTH AND LOW-LATENCY NETWORK: MSI's premium network solution provides incredible data transfer speed for demanding users. 
- 
-   
- ოფიციალური მწარმოებლის საიტი: https://www.msi.com/Motherboard/B760M-GAMING-PLUS-WIFI/Specification",in stock,new,450 GEL,https://ivago.ge/product/msi-b760m-gaming-plus-wifi/,https://ivago.ge/wp-content/uploads/2026/08/product_1697770219f31a9d623d8f4bf915eae1ce1891b12e-scaled.webp,Ivago,,deda-daphebi
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.msi.com/Motherboard/B760M-GAMING-PLUS-WIFI/Specification  
+ იხილეთ ასევე:  დედა დაფები  ·  MSI",in stock,new,450 GEL,https://ivago.ge/product/msi-b760m-gaming-plus-wifi/,https://ivago.ge/wp-content/uploads/2026/08/product_1697770219f31a9d623d8f4bf915eae1ce1891b12e-scaled.webp,Ivago,,deda-daphebi
 7637,MSI Z790 GAMING PLUS WIFI,"MSI Z790 GAMING PLUS WIFI — მახასიათებლები 
  
  სოკეტი: LGA 1700 
@@ -2693,7 +2639,7 @@ id,title,description,availability,condition,price,link,image_link,brand,item_gro
  
  თავსებადობა და შენიშვნა 
  ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
-  ოფიციალური მწარმოებლის საიტი:   https://www.msi.com/Motherboard/Z790-GAMING-PLUS-WIFI/specification/  
+  ოფიციალური მწარმოებლის საიტი:   https://www.msi.com/Motherboard/Z790-GAMING-PLUS-WIFI/Specification  
  იხილეთ ასევე:  დედა დაფები  ·  MSI",in stock,new,715 GEL,https://ivago.ge/product/msi-z790-gaming-plus-wifi/,https://ivago.ge/wp-content/uploads/2026/08/product_1691472258528b763d422bfb5cebe788258bcc10d4.webp,Ivago,,deda-daphebi
 7617,Kingston KF556C36BWEA-32,"Kingston FURY Beast RGB 32GB DDR5 ოპერატიული მეხსიერება. მოდული გათვლილია 5600MT/s სიჩქარეზე CL36 დაყოვნებით. ტესტირებული ტაიმინგებია 36-38-38, სამუშაო ძაბვა — 1.25V. მხარდაჭერილია AMD EXPO / Intel XMP. მოდულის კონფიგურაცია: 288-pin DIMM, 2RX8. მოდელს აქვს RGB განათება. 
   ძირითადი მახასიათებლები:  
@@ -4032,26 +3978,44 @@ Top: 280 / 360 / 420 მმ Side: 280 / 360 / 420 მმ Bottom: 280 / 360 მ�
 7005,Intel Core Ultra 5 225F,"Intel Core Ultra 5 225F — ახალი პროდუქტი ივაგო (IVAGO)-ში კარგ ფასად. ხელმისაწვდომია განვადება, ოფიციალური გარანტია და სწრაფი მიწოდება საქართველოში. ნახე ფასი, ფოტოები და სრული ტექნიკური მახასიათებლები.",out of stock,new,470 GEL,https://ivago.ge/product/intel-core-ultra-5-225f/,https://ivago.ge/wp-content/uploads/2026/09/Intel-Core-Ultra-5-225F.png,Ivago,,protsesorebi
 6996,Intel Core Ultra 7 265KF,"Intel Core Ultra 7 265KF — ახალი პროდუქტი ივაგო (IVAGO)-ში კარგ ფასად. ხელმისაწვდომია განვადება, ოფიციალური გარანტია და სწრაფი მიწოდება საქართველოში. ნახე ფასი, ფოტოები და სრული ტექნიკური მახასიათებლები.",in stock,new,865 GEL,https://ivago.ge/product/intel-core-ultra-7-265kf/,https://ivago.ge/wp-content/uploads/2026/09/Intel-Core-Ultra-7-265KF.png,Ivago,,protsesorebi
 6986,Asus Prime RTX 5060 Ti 16 GB OC,"Asus Prime RTX 5060 Ti 16 GB OC — ახალი პროდუქტი ივაგო (IVAGO)-ში კარგ ფასად. ხელმისაწვდომია განვადება, ოფიციალური გარანტია და სწრაფი მიწოდება საქართველოში. ნახე ფასი, ფოტოები და სრული ტექნიკური მახასიათებლები.",out of stock,new,2160 GEL,https://ivago.ge/product/asus-prime-rtx-5060-ti-16-gb-oc/,https://ivago.ge/wp-content/uploads/2026/04/1-2.webp,Ivago,,video-barathebi
-6976,ASUS TUF GAMING B760M-PLUS WIFI II,"Intel LGA 1700 Socket: Ready for 14th, 13th and 12th Gen Intel processors 
- Enhanced power solution: 12+1 DrMOS power stages, six-layer PCB, 8+8 ProCool sockets, military-grade TUF components and Digi+ VRM for maximum durability 
- Comprehensive cooling: Enlarged VRM heatsinks, M.2 heatsinks, PCH heatsink, hybrid fan headers and Fan Xpert 2+ 
- Latest connectivity: PCIe 5.0 slot, three PCIe 4.0 M.2 slots, rear USB 20Gbps Type-C, front panel header for USB 10Gbps Type-C and Thunderbolt (USB4) header support 
- Made for online gaming: WiFi 6E, Realtek 2.5Gb Ethernet, TUF LANGuard 
- Two-way AI Noise-Cancelation: Reduces background noise from the microphone and audio output for crystal-clear communication in games or video conferences",in stock,new,520 GEL,https://ivago.ge/product/asus-tuf-gaming-b760m-plus-wifi-ii/,https://ivago.ge/wp-content/uploads/2026/04/1-1.webp,Ivago,,deda-daphebi
+6976,ASUS TUF GAMING B760M-PLUS WIFI II,"ASUS TUF GAMING B760M-PLUS WIFI II — მახასიათებლები 
+ 
+ სოკეტი: LGA 1700 
+ ჩიფსეტი: Intel B760 
+ მეხსიერების ტიპი: DDR5 
+ მაქს. მეხსიერება: 192 GB 
+ RAM სლოტები: 4 DIMM 
+ PCI Express: PCIe 5.0 x16; PCIe 4.0 x4; PCIe 3.0 x1 
+ M.2: 3 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
+ Wi‑Fi: Wi‑Fi 6E 
+ Bluetooth: Bluetooth 5.3 
+ LAN: 1 x Realtek 2.5Gb Ethernet TUF LANGuard 
+ ფორმ-ფაქტორი: mATX 
+ BIOS: 128 Mb Flash ROM, UEFI AMI BIOS 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b760m-plus-wifi-ii/techspec/  
+ იხილეთ ასევე:  დედა დაფები  ·  ASUS",in stock,new,520 GEL,https://ivago.ge/product/asus-tuf-gaming-b760m-plus-wifi-ii/,https://ivago.ge/wp-content/uploads/2026/04/1-1.webp,Ivago,,deda-daphebi
 6963,ASUS ROG CROSSHAIR X870E HERO,"ASUS ROG CROSSHAIR X870E HERO — მახასიათებლები 
  
  სოკეტი: AM5 
  ჩიფსეტი: AMD X870E 
  მეხსიერების ტიპი: DDR5 
- მაქს. მეხსიერება: 256GB 
+ მაქს. მეხსიერება: 256 GB 
  RAM სლოტები: 4 DIMM 
  M.2: 5 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
  Wi‑Fi: Wi‑Fi 7 
- LAN: 1 x Intel ® 2.5Gb Ethernet 1 x Realtek 5Gb Ethernet ASUS LANGuard 
+ Bluetooth: Bluetooth 5.4 
+ LAN: 1 x Intel 2.5Gb Ethernet 1 x Realtek 5Gb Ethernet ASUS LANGuard 
  ფორმ-ფაქტორი: ATX 
+ თავსებადი პროცესორები: AMD Socket AM5 for AMD Ryzen 9000 & 8000 & 7000 Series Desktop Processors* * Refer to https://www.asus.com/support/download-center/ for CPU support list. 
+ PCIe — Ryzen 9000/7000: 2×PCIe 5.0 x16 (x16 ან x8/x8 ან x8/x4/x4 რეჟიმი) 
+ PCIe — Ryzen 8700/8600/8400: 2×PCIe 4.0 x16 (პირველი x8 რეჟიმში, მეორე ითიშება) 
+ PCIe — Ryzen 8500/8300: 2×PCIe 4.0 x16 (პირველი x4 რეჟიმში, მეორე ითიშება) 
  BIOS: 256Mb Flash ROM, UEFI AMI BIOS 
- Manageability: WOL by PME, PXE 
- ოპერაციული სისტემა: Windows ® 11 
  
  თავსებადობა და შენიშვნა 
  ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
@@ -4075,51 +4039,91 @@ Top: 280 / 360 / 420 მმ Side: 280 / 360 / 420 მმ Bottom: 280 / 360 მ�
  SMART THERMAL CONTROL: Samsung’s own nickel-coated controller delivers effective thermal control; With its slim size, 990 PRO is a perfect fit for desktops and laptops that meet the PCI-SIG D8 standard 
  THE CHAMPION MAKER: Up to 65% improvement in random performance enables faster loads for an ultimate gaming experience on PS5 and DirectStorage PC games 
  SAMSUNG MAGICIAN SOFTWARE: Get the most out of your SSD with Samsung Magician’s advanced yet intuitive optimization tools; Monitor drive health, protect valuable data, and receive important updates for your 990 PRO",out of stock,new,880 GEL,https://ivago.ge/product/samsung-990-pro-1tb/,https://ivago.ge/wp-content/uploads/2026/03/3.webp,Ivago,,ssd
-6883,ASUS ROG STRIX B850-A GAMING WIFI,"AMD AM5 Socket: Ready for AMD Ryzen 9000, 8000 and 7000 series desktop processors 
- Ultrafast Connectivity: PCIe 5.0, two M.2 slots, Realtek 2.5Gb Ethernet, Wi-Fi 7, rear USB 5Gbps Type-A, front USB 5Gbps support 
- Comprehensive Cooling: VRM heatsink, PCH heatsink, hybrid fan headers and Fan Xpert 2+ 
- Aura Sync RGB Lighting: Onboard Addressable Gen 2 headers for RGB LED strips, easily synced with Aura Sync-capable hardware",in stock,new,800 GEL,https://ivago.ge/product/asus-rog-strix-b850-a-gaming-wifi/,https://ivago.ge/wp-content/uploads/2026/02/1-2.webp,Ivago,,deda-daphebi
+6883,ASUS ROG STRIX B850-A GAMING WIFI,"ASUS ROG STRIX B850-A GAMING WIFI — მახასიათებლები 
+ 
+ სოკეტი: AM5 
+ ჩიფსეტი: AMD B850 
+ მეხსიერების ტიპი: DDR5 
+ მაქს. მეხსიერება: 256 GB 
+ RAM სლოტები: 4 DIMM 
+ PCI Express: Ryzen 9000/7000: PCIe 5.0 x16; Ryzen 8000: PCIe 4.0 x8/x4 (x16 სლოტი); B850: PCIe 4.0 x16 (x4 რეჟიმი) 
+ M.2: 4 x M.2 
+ SATA: 2 × SATA 6 Gb/s 
+ Wi‑Fi: Wi‑Fi 7 
+ Bluetooth: Bluetooth 5.4 
+ LAN: 1 x Intel 2.5Gb Ethernet ASUS LANGuard 
+ ფორმ-ფაქტორი: ATX 
+ თავსებადი პროცესორები: AMD Socket AM5 for AMD Ryzen 9000 & 8000 & 7000 Series Desktop Processors* * Refer to https://www.asus.com/support/download-center/ for CPU support list. 
+ M.2 თავსებადობა: PCIEX16(G4) სლოტის გამოყენებისას M.2_3 ითიშება 
+ BIOS: 256 Mb Flash ROM, UEFI AMI BIOS 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://rog.asus.com/motherboards/rog-strix/rog-strix-b850-a-gaming-wifi/spec/  
+ იხილეთ ასევე:  დედა დაფები  ·  ASUS",in stock,new,800 GEL,https://ivago.ge/product/asus-rog-strix-b850-a-gaming-wifi/,https://ivago.ge/wp-content/uploads/2026/02/1-2.webp,Ivago,,deda-daphebi
 6870,ASUS TUF GAMING B850-E WIFI,"ASUS TUF GAMING B850-E WIFI — მახასიათებლები 
  
  სოკეტი: AM5 
  ჩიფსეტი: AMD B850 
  მეხსიერების ტიპი: DDR5 
+ მაქს. მეხსიერება: 256 GB 
+ RAM სლოტები: 4 DIMM 
+ PCI Express: Ryzen 9000/7000: PCIe 5.0 x16; Ryzen 8000: PCIe 4.0 x16 (x8/x4 რეჟიმი); B850: PCIe 4.0 x16 (x1 რეჟიმი), PCIe 4.0 x1 
  M.2: 3 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
  Wi‑Fi: Wi‑Fi 6E 
+ Bluetooth: Bluetooth 5.3 
  LAN: 1 x Realtek 2.5Gb Ethernet TUF LANGuard 
  ფორმ-ფაქტორი: ATX 
+ თავსებადი პროცესორები: AMD Socket AM5 for AMD Ryzen 9000 & 8000 & 7000 Series Desktop Processors* * Refer to https://www.asus.com/support/download-center/ for CPU support list. 
  BIOS: 256 Mb Flash ROM, UEFI AMI BIOS 
- Manageability: WOL by PME, PXE 
- ოპერაციული სისტემა: Windows 11, Windows 10 64-bit 
  
  თავსებადობა და შენიშვნა 
  ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
   ოფიციალური მწარმოებლის საიტი:   https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b850-e-wifi/techspec/  
  იხილეთ ასევე:  დედა დაფები  ·  ASUS",in stock,new,760 GEL,https://ivago.ge/product/asus-tuf-gaming-b850-e-wifi/,https://ivago.ge/wp-content/uploads/2026/02/1-1.webp,Ivago,,deda-daphebi
-6864,MSI MAG B760 TOMAHAWK WIFI,"BIOS update may be required when used with some 14th generation Intel Core processors, visit MSI support website for more information 
- Supports Intel Core 14th Gen / 13th Gen / 12th Gen (LGA 1700) / Pentium Gold / Celeron Processor 
- Memory Support: DDR5- 7000+ MHz (OC) 
- Lightning Gen5: the latest PCIe 5.0 solution with up to 128GB/s bandwidth for maximum transfer speed. 
- Wi-Fi 6E: the latest wireless solution supports 6GHz spectrum, MU-MIMO and BSS color technology, delivering speeds up to 2400Mbps 
- 2.5G Network Solution: Featuring premium 2.5G LAN to deliver better network experience 
- 6 layer PCB with 2oz Thickened Copper: An Enhanced PCB design provides higher performance and long lasting system stability without any compromise 
- Lightning USB 20G 
- M.2 Shield FROZR: M.2 Thermal solution. Keeps M.2 SSDs safe while preventing throttling, making them run faster 
- Memory Boost: Advanced technology to deliver pure data signals for the best performance, stability and combability",in stock,new,650 GEL,https://ivago.ge/product/msi-mag-b760-tomahawk-wifi/,https://ivago.ge/wp-content/uploads/2026/02/1.webp,Ivago,,deda-daphebi
+6864,MSI MAG B760 TOMAHAWK WIFI,"MSI MAG B760 TOMAHAWK WIFI — მახასიათებლები 
+ 
+ სოკეტი: LGA 1700 
+ ჩიფსეტი: Intel B760 
+ მეხსიერების ტიპი: DDR5 
+ მაქს. მეხსიერება: 256 GB 
+ RAM სლოტები: 4 DIMM 
+ PCI Express: PCIe 5.0 x16; PCIe 3.0 x4; PCIe 4.0 x1 
+ M.2: 3 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
+ Wi‑Fi: Wi‑Fi 6E 
+ Bluetooth: Bluetooth 5.3 
+ LAN: Realtek 2.5Gbps LAN 
+ ფორმ-ფაქტორი: ATX 
+ თავსებადი პროცესორები: Intel Core 14th/ 13th/ 12th Gen Processors, Intel Pentium Gold and Celeron Processors 
+ PCIe სლოტები (ფიზიკური ფორმატი): 2 × x16; 1 × x1 
+ აუდიო: Realtek ALC897 Codec 7.1-Channel High Performance Audio Supports S/PDIF output 
+ დიაგნოსტიკური ინდიკატორები: 4x EZ Debug LED 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.msi.com/Motherboard/MAG-B760-TOMAHAWK-WIFI/Specification  
+ იხილეთ ასევე:  დედა დაფები  ·  MSI",in stock,new,650 GEL,https://ivago.ge/product/msi-mag-b760-tomahawk-wifi/,https://ivago.ge/wp-content/uploads/2026/02/1.webp,Ivago,,deda-daphebi
 6848,Asus ROG CROSSHAIR X870E APEX,"Asus ROG CROSSHAIR X870E APEX — მახასიათებლები 
  
  სოკეტი: AM5 
  ჩიფსეტი: AMD X870E 
  მეხსიერების ტიპი: DDR5 
- მაქს. მეხსიერება: 128GB 
+ მაქს. მეხსიერება: 128 GB 
  RAM სლოტები: 2 DIMM 
  M.2: 5 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
  Wi‑Fi: Wi‑Fi 7 
+ Bluetooth: Bluetooth 5.4 
  LAN: 1 x Realtek 5Gb Ethernet ASUS LANGuard 
  ფორმ-ფაქტორი: ATX 
+ თავსებადი პროცესორები: AMD Socket AM5 for AMD Ryzen 9000 & 8000 & 7000 Series Desktop Processors* * Refer to https://www.asus.com/support/download-center/ for CPU support list. 
+ PCIe — Ryzen 9000/7000: 2×PCIe 5.0 x16 (x16 ან x8/x8 ან x8/x4/x4 რეჟიმი) 
+ PCIe — Ryzen 8700/8600/8400: 2×PCIe 4.0 x16 (პირველი x8 რეჟიმში, მეორე ითიშება) 
+ PCIe — Ryzen 8500/8300: 2×PCIe 4.0 x16 (პირველი x4 რეჟიმში, მეორე ითიშება) 
+ PCIe — X870E: PCIe 4.0 x4, PCIe 3.0 x1 
  BIOS: 2 x 256 Mb Flash ROM, UEFI AMI BIOS 
- Manageability: WOL by PME 
- ოპერაციული სისტემა: Windows 11 (22H2 & later) 
  
  ხუთი M.2 სლოტიდან სამი დედაპლატაზეა, ორი კი დამატებით DIMM.2 ბარათზე. 
  თავსებადობა და შენიშვნა 
@@ -4131,157 +4135,399 @@ Top: 280 / 360 / 420 მმ Side: 280 / 360 / 420 მმ Bottom: 280 / 360 მ�
  სოკეტი: AM5 
  ჩიფსეტი: AMD X870E 
  მეხსიერების ტიპი: DDR5 
- მაქს. მეხსიერება: 256GB 
+ მაქს. მეხსიერება: 256 GB 
  RAM სლოტები: 4 DIMM 
  M.2: 5 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
  Wi‑Fi: Wi‑Fi 7 
- LAN: 1 x Realtek 5Gb Ethernet 1 x Marvell ® AQtion 10Gb Ethernet ASUS LANGuard 
+ Bluetooth: Bluetooth 5.4 
+ LAN: 1 x Realtek 5Gb Ethernet 1 x Marvell AQtion 10Gb Ethernet ASUS LANGuard 
  ფორმ-ფაქტორი: E-ATX 
+ თავსებადი პროცესორები: AMD Socket AM5 for AMD Ryzen 9000 & 8000 & 7000 Series Desktop Processors* * Refer to https://www.asus.com/support/download-center/ for CPU support list. 
+ PCIe — Ryzen 9000/7000: 2×PCIe 5.0 x16 (x16 ან x8/x8 ან x8/x4/x4 რეჟიმი) 
+ PCIe — Ryzen 8700/8600/8400: 2×PCIe 4.0 x16 (პირველი x8 რეჟიმში, მეორე ითიშება) 
+ PCIe — Ryzen 8500/8300: 2×PCIe 4.0 x16 (პირველი x4 რეჟიმში, მეორე ითიშება) 
  BIOS: 2 x 256 Mb Flash ROM, UEFI AMI BIOS 
- Manageability: WOL by PME 
- ოპერაციული სისტემა: Windows ® 11 
  
  ხუთი M.2 სლოტიდან სამი დედაპლატაზეა, ორი კი დამატებით DIMM.2 ბარათზე. 
  თავსებადობა და შენიშვნა 
  ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
   ოფიციალური მწარმოებლის საიტი:   https://rog.asus.com/motherboards/rog-crosshair/rog-crosshair-x870e-extreme/spec/  
  იხილეთ ასევე:  დედა დაფები  ·  ASUS",out of stock,new,3710 GEL,https://ivago.ge/product/asus-rog-crosshair-x870e-extreme/,https://ivago.ge/wp-content/uploads/2026/01/1-38.webp,Ivago,,deda-daphebi
-6827,Asus X870 MAX GAMING WIFI7,"Ready for Advanced AI PC: Designed for the future of AI computing, with the power and connectivity needed for demanding AI applications  
-  AMD AM5 Socket: Ready for AMD Socket AM5 for AMD Ryzen 9000 & 8000 & 7000 Series Desktop Processors  
-  Enhanced Power Solution: 12+2+1 80A DrMOS power stages, 8-layer PCB, ProCool connectors, alloy chokes and durable capacitors for stable power delivery  
-  Ultrafast Connectivity: Wi-Fi 7, PCIe 5.0 x16 slot, PCIe 5.0 M.2 slot, Realtek 2.5Gb Ethernet, USB4 (40Gbps) Type-C ports, front USB 20Gbps Type-C port  
-  Comprehensive Cooling: Large VRM heatsinks, M.2 and PCH heatsinks, hybrid fan headers and Fan Xpert 4 with AI Cooling II  
-  DIY-Friendly Design: Pre-mounted I/O shield, PCIe Slot Q-Release, BIOSFlashBack, Q-Antenna, Flexible M.2 heatsink, Q-Dashboard, Q-LED Core  
-  Unmatched Personalization: Three Addressable RGB Gen 2 headers, all configurable with ASUS-exclusive Aura Sync RGB lighting",in stock,new,1000 GEL,https://ivago.ge/product/asus-x870-max-gaming-wifi7/,https://ivago.ge/wp-content/uploads/2026/01/1-37.webp,Ivago,,deda-daphebi
-6816,Asus X870 MAX GAMING WIFI7 W,"Ready for Advanced AI PC: Designed for the future of AI computing, with the power and connectivity needed for demanding AI applications  
-  AMD AM5 Socket: Ready for AMD Socket AM5 for AMD Ryzen 9000 & 8000 & 7000 Series Desktop Processors  
-  Enhanced Power Solution: 12+2+1 80A DrMOS power stages, 8-layer PCB, ProCool connectors, alloy chokes and durable capacitors for stable power delivery  
-  Ultrafast Connectivity: Wi-Fi 7, PCIe 5.0 x16 slot, PCIe 5.0 M.2 slot, Realtek 2.5Gb Ethernet, USB4 (40Gbps) Type-C ports, front USB 20Gbps Type-C port  
-  Comprehensive Cooling: Large VRM heatsinks, M.2 and PCH heatsinks, hybrid fan headers and Fan Xpert 4 with AI Cooling II  
-  DIY-Friendly Design: Pre-mounted I/O shield, PCIe Slot Q-Release, BIOSFlashBack, Q-Antenna, Flexible M.2 heatsink, Q-Dashboard, Q-LED Core  
-  Unmatched Personalization: Three Addressable RGB Gen 2 headers, all configurable with ASUS-exclusive Aura Sync RGB lighting",in stock,new,1000 GEL,https://ivago.ge/product/asus-x870-max-gaming-wifi7-w/,https://ivago.ge/wp-content/uploads/2026/01/1-36.webp,Ivago,,deda-daphebi
-6807,Asus Prime B760M-R D4,"Ready for Advanced AI PC: Designed for the future of AI computing, with the power and connectivity needed for demanding AI applications 
- Intel LGA 1700 Socket: Ready for 14th,13th and 12th Gen Intel processors 
- Ultrafast Connectivity: PCIe 4.0, two PCIe 4.0 M.2 slots, Realtek 2.5Gb Ethernet and front USB 5Gbps support 
- Comprehensive Cooling: VRM heatsink, PCH heatsink, hybrid fan headers and Fan Xpert 2+ 
- Aura Sync RGB Lighting: Onboard Addressable Gen 2 headers for RGB LED strips, easily synced with Aura Sync-capable hardwares 
- Two-Way AI Noise Cancelation: Reduces background noise from the microphone and audio output for crystal-clear communication in games or video conferences",out of stock,new,320 GEL,https://ivago.ge/product/asus-prime-b760m-r-d4/,https://ivago.ge/wp-content/uploads/2026/01/1-35.webp,Ivago,,deda-daphebi
-6800,Asus Prime B760M-A-CSM,"Ready for Advanced AI PC: Designed for the future of AI computing, with the power and connectivity needed for demanding AI applications 
- Intel LGA 1700 Socket: Ready for 14th, 13th and 12th Gen Intel processors 
- ASUS CSM Program: A stable motherboard supply, end-of-life notifications, and IT software for business motherboards 
- Ultrafast Connectivity: PCIe 4.0, two M.2 slots, Realtek 2.5Gb Ethernet, rear USB 3.2 Gen 2, front USB 3.2 Gen 1 Type-C 
- Comprehensive Cooling: VRM heatsinks, M.2 heatsink, PCH heatsink, hybrid fan headers and Fan Xpert 2+ 
- Exclusive Memory Technology: ASUS Enhanced Memory Profile II and ASUS OptiMem II 
- Aura Sync RGB Lighting: Onboard Addressable Gen 2 headers and Aura RGB header for RGB LED strips, easily synced with Aura Sync-capable hardware 
- ASUS Control Center Express: Real-time IT monitoring and management software for enhanced data protection",in stock,new,450 GEL,https://ivago.ge/product/asus-prime-b760m-a-csm/,https://ivago.ge/wp-content/uploads/2026/01/1-34.webp,Ivago,,deda-daphebi
-6789,Asus Prime B760M-F WIFI,"Ready for Advanced AI PC: Designed for the future of AI computing, with the power and connectivity needed for demanding AI applications 
- Intel LGA 1700 Socket: Ready for 14th, 13th and 12th Gen Intel processors 
- Ultrafast Connectivity: PCIe 5.0, two PCIe 4.0 M.2 slots, Realtek 1Gb Ethernet and front USB 5Gbps support 
- Comprehensive Cooling: PCH heatsink, hybrid fan headers and Fan Xpert 2+ 
- Aura Sync RGB Lighting: Onboard Addressable RGB Gen 2 headers for RGB LED strips, easily synced with Aura Sync-capable hardwares 
- Two-Way AI Noise Cancelation: Reduces background noise from the microphone and audio output for crystal-clear communication in games or video conferences",out of stock,new,440 GEL,https://ivago.ge/product/asus-prime-b760m-f-wifi/,https://ivago.ge/wp-content/uploads/2026/01/1-33.webp,Ivago,,deda-daphebi
-6780,Asus PRIME Z890-P,"Support for Intel Core Ultra Arrow Lake-S processors on socket LGA 1851
- Support for DDR5 memory, up to 7600 MHz (OC) 
- 1 x M.2 PCIe 5.0 4x slot + 3 x M.2 PCIe 4.0 4x slots 
- PCI-Express 5.0 16x slot with Q-Release technology (easy graphics card ejection) 
- ASUS 5X PROTECTION III with DIGI+ VRM, LANGuard, Overvoltage Protection 
- Optimised cooling: large VRM heat sinks and heat sink for M.2 PCIe 5.0 slot 
- Thunderbolt 4 (USB-C) 40 Gbps compatible Display Port 
- 2.5 GbE LAN",in stock,new,830 GEL,https://ivago.ge/product/asus-prime-z890-p/,https://ivago.ge/wp-content/uploads/2026/01/1-32.webp,Ivago,,deda-daphebi
-6770,Asus PRIME Z890-P WIFI,"Ready for Advanced AI PCs: Designed for the future of AI computing, with the power and connectivity needed for demanding AI applications 
- Intel® LGA 1851 Socket: Ready for Intel® Core™ Ultra Processors (series 2) 
- Exclusive AI: AI Cooling II and AI Networking II to simplify setup and improve performance 
- Robust Power Solution: 14+1+1+2 80A DrMOS power stages with ProCool power connectors, 6-layer PCB, alloy chokes and durable capacitors for stable power delivery 
- Optimized Thermal Design: Large VRM heatsinks, M.2 and PCH heatsinks, hybrid fan headers and Fan Xpert 4 with AI Cooling II 
- Latest M.2 Support: One onboard PCIe® 5.0 M.2 slot with cooling solution and three PCIe 4.0 M.2 slots 
- Abundant Connectivity: Thunderbolt™ 4 USB Type-C® port, front panel USB 10Gbps Type-C® port, Thunderbolt™ (USB4®) header support 
- High-Performance Networking: On-board Wi-Fi 7 (802.11be) with ASUS WiFi Q-Antenna and Realtek 2.5 Gb Ethernet",out of stock,new,835 GEL,https://ivago.ge/product/asus-prime-z890-p-wifi/,https://ivago.ge/wp-content/uploads/2026/01/1-31.webp,Ivago,,deda-daphebi
-6761,ASUS TUF GAMING B760-PLUS WIFI s1700 B760 4xDDR5 M.2 HDMI DP Wi-Fi BT ATX,"Intel LGA 1700 socket: Ready for 14th Gen Intel Core Processors, 13th Gen Intel Core processors & 12th Gen Intel Core, Pentium® Gold and Celeron Processors. 
- Enhanced power solution: 12+1 DrMOS power stages, six-layer PCB, 8+4 ProCool sockets, military-grade TUF components and Digi+ VRM for maximum durability. 
- Comprehensive cooling: Enlarged VRM heatsinks, M.2 heatsinks, PCH heatsink, hybrid fan headers and Fan Xpert 4. 
- Latest connectivity: PCIe 5.0 slot, PCIe 4.0 M.2 slots, rear USB 3.2 Gen 2×2 Type-C, front panel header for USB 3.2 Gen 2 Type-C and Thunderbolt™ (USB4) header support. 
- Made for online gaming: Intel WiFi 6, Realtek 2.5Gb Ethernet, TUF LANGuar. 
- Two-way AI Noise-Cancelation: Reduces background noise from the microphone and audio output for crystal-clear communication in games or video conferences. 
- DDR5 7200(OC)/7000(OC)/6800(OC)/6600(OC)/6400(OC)/ 6200(OC)/ 6000(OC)/ 5800(OC)/ 5600/ 5400/5200/ 5000/ 4800 Non-ECC, Un-buffered Memory*",out of stock,new,575 GEL,https://ivago.ge/product/asus-tuf-gaming-b760-plus-wifi-s1700-b760-4xddr5-m-2-hdmi-dp-wi-fi-bt-atx/,https://ivago.ge/wp-content/uploads/2026/01/1-30.webp,Ivago,,deda-daphebi
-6752,ASUS Motherboard TUF GAMING Z890-PRO WIFI s1851 Z890 4xDDR5 M.2 DP HDMI Wi-Fi BT ATX,"ASUS TUF Gaming Z890-PRO WiFi Z890 LGA 1851 ATX Motherboard, Intel® Core Ultra Series 2 Ready, Advanced AI PC-Ready, 16+1+2+1 Stages, DDR5, PCIe® 5.0, Thunderbolt 4 Type-C, 4X M.2, Wi-Fi 7, 2.5Gb",in stock,new,1140 GEL,https://ivago.ge/product/asus-motherboard-tuf-gaming-z890-pro-wifi-s1851-z890-4xddr5-m-2-dp-hdmi-wi-fi-bt-atx/,https://ivago.ge/wp-content/uploads/2026/01/1-29.webp,Ivago,,deda-daphebi
-6742,ASUS TUF GAMING Z890-PLUS WIFI s1851 Z890 4xDDR5 M.2 DP HDMI Wi-Fi BT ATX,"Ready for Advanced AI PCs: Designed for the future of AI computing, with the power and connectivity needed for demanding AI applications 
- Intel® LGA 1851 Socket: Ready for Intel® Core™ Ultra Processors (series 2) 
- Exclusive AI: AI Cooling II and AI Networking II to simplify setup and improve performance 
- Robust Power Solution: 16+1+2+1 80A DrMOS power stages with ProCool power connectors, 8-layer PCB, alloy chokes and durable capacitors for stable power delivery 
- Optimized Thermal Design: Large VRM heatsinks, M.2 and PCH heatsinks, hybrid fan headers and Fan Xpert 4 with AI Cooling II 
- Latest M.2 Support: One onboard PCIe® 5.0 M.2 slot with cooling solution and three PCIe 4.0 M.2 slots 
- Abundant Connectivity: Thunderbolt™ 4 USB Type-C® port, front panel USB 20Gbps Type-C® port, Thunderbolt™ (USB4®) header",in stock,new,1050 GEL,https://ivago.ge/product/asus-tuf-gaming-z890-plus-wifi-s1851-z890-4xddr5-m-2-dp-hdmi-wi-fi-bt-atx/,https://ivago.ge/wp-content/uploads/2026/01/1-28.webp,Ivago,,deda-daphebi
-6735,GIGABYTE Motherboard Z790 A PRO X WIFI7 s1700 Z790 4xDDR5 M.2 Wi-Fi ATX,"Intel LGA 1700 Socket: Supports 14th and 13th processors 
- Dual Channel DDR5: 4xDIMMs with XMP 3.0 memory module support 
- Commanding Power Design: Digital Twin 18+1+2 Phases VRM Solution 
- Cutting-Edge Thermal Design: VRM Thermal Armor Advanced & M.2 Thermal Guard 
- Ultra-Fast Storage: 5xM.2 slots, including 1xPCIe 5.0 x4 
- Fast Networks: 5GbE LAN & Wi-Fi 7 
- Extended Connectivity: PCIe 5.0, DP, HDMI, Front & Rear USB-C 20Gb/s 
- Fine Tuning Features: RGB FUSION 2.0, Supports Addressable LED & RGB LED Strips, Smart Fan 6, Q-Flash Plus Update BIOS without installing CPU, Memory, and GPU",in stock,new,1070 GEL,https://ivago.ge/product/gigabyte-motherboard-z790-a-pro-x-wifi7-s1700-z790-4xddr5-m-2-wi-fi-atx/,https://ivago.ge/wp-content/uploads/2026/01/1-27.webp,Ivago,,deda-daphebi
-6728,ASUS PRIME Z790-P WIFI s1700 Z790 4xDDR5 M.2 HDMI DP Wi-Fi BT ATX,"BIOS update may be required when used with some 14th generation Intel Core processors, visit ASUS support website for more information 
- Intel LGA 1700 socket: Ready for 14th & 13th & 12th Gen Intel Core processors, support PCIe 5.0 and DDR5 and out of box Windows 11 ready 
- Enhanced Power Solution: 14+1 DrMOS, ProCool connector, alloy chokes and durable capacitors for stable power delivery 
- Comprehensive Cooling: Large VRM heatsink, flexible M.2 heatsink, PCH heatsink, hybrid fan headers and Fan Xpert 4 
- Boosted Memory Performance: ASUS OptiMem II proprietary trace layout allows memory kits to operate at higher frequencies with lower voltages to maximize system performance. 
- Ultrafast Connectivity:PCIe 5.0, DDR5, WiFi 6, Realtek 2.5Gb Ethernet, USB 3.2 Gen 2×2 Type-C, front panel USB 3.2 Gen 2 Type-C, Thunderbolt 4(USB4) header support 
- PC DIY Friendly: PCIe 5.0 Safeslot, Q-LED Code",in stock,new,630 GEL,https://ivago.ge/product/asus-prime-z790-p-wifi-s1700-z790-4xddr5-m-2-hdmi-dp-wi-fi-bt-atx/,https://ivago.ge/wp-content/uploads/2026/01/1-26.webp,Ivago,,deda-daphebi
-6718,ASUS TUF GAMING Z790-PLUS WIFI s1700 Z790 4xDDR5 M.2 HDMI DP Wi-Fi BT ATX,"BIOS update may be required when used with some 14th generation Intel Core processors, visit ASUS support website for more information 
- Intel LGA 1700 socket: Ready for 14th & 13th & 12th Gen Intel Core processors, support PCIe 5.0 and out of box Windows 11 ready 
- Enhanced Power Solution: 16+1 DrMOS, ProCool sockets, military-grade TUF components, and Digi+ VRM for maximum durability and performance 
- Ultra Fast Gaming Networking : WiFi 6 AX201 (802.11 ax), Intel I225-V 2.5Gb LAN, TUF LANGuard and TurboLAN technology 
- Fastest Connectivity: 4x M.2/NVMe SSD, Front panel USB 3.2 Gen 2 Type-C header, USB Gen 2×2 Type-C and Thunderbolt 4 (USB4) header 
- PC DIY Friendly: SafeDIMM, PCIe 5.0 Safeslot, Q-LED, M.2 Q-Latch, Pre-mount I/O shield 
- New TUF Gaming Aesthetics: New ID design, Synchronizable LED effects across a vast portfolio of compatible PC gear, including addressable RGB strips with Aura Sync 
- Immersive Gaming Audio & AI Noise Cancellation:The Realtek S1200A codec",out of stock,new,915 GEL,https://ivago.ge/product/asus-tuf-gaming-z790-plus-wifi-s1700-z790-4xddr5-m-2-hdmi-dp-wi-fi-bt-atx/,https://ivago.ge/wp-content/uploads/2026/01/1-25.webp,Ivago,,deda-daphebi
-6713,ASUS PRIME Z790-A WIFI s1700 Z790 4xDDR5 M.2 HDMI DP Wi-Fi BT ATX,"BIOS update may be required when used with some 14th generation Intel Core processors, visit ASUS support website for more information 
- Intel LGA 1700 socket: Ready for 14th &13th & 12th Gen Intel Core processors and Windows 11, support PCIe 5.0 and DDR5 
- AI Motherboard : AI overclocking, AI cooling II and Two-way AI noise cancellation 
- Enhanced Power Solution: 16+1 DrMOS, ProCool sockets, alloy chokes and durable capacitors for stable power delivery 
- Comprehensive Cooling: Large VRM heatsink, M.2 heatsink, M.2 backplate with Q-Latch, hybrid fan headers and Fan Xpert 4 
- Next-gen connectivity: DDR5 memory, PCIe 5.0, Intel 2.5 Gb Ethernet, USB 3.2 Gen2x2 Type-C, front panel USB 3.2 Gen 2 Type-C, Thunderbolt 4 header support 
- Boosted Memory Performance: Careful routing of traces and vias, plus ground layer optimizations to preserve signal integrity for improved memory overclocking with ASUS OptiMem II 
- PC DIY design: PCIe Slot Q-Release, M.2 Q-Latch, Q-LED Core, and SafeSlot",in stock,new,790 GEL,https://ivago.ge/product/asus-prime-z790-a-wifi-s1700-z790-4xddr5-m-2-hdmi-dp-wi-fi-bt-atx/,https://ivago.ge/wp-content/uploads/2026/01/1-24.webp,Ivago,,deda-daphebi
-6706,ASUS ROG STRIX Z790-A GAMING WIFI II s1700 Z790 4xDDR5 M.2 HDMI DP Wi-Fi BT ATX,"BIOS update may be required when used with some 14th generation Intel Core processors, visit ASUS support website for more information 
- Intel LGA 1700 socket: Ready for 14th & 13th & 12th Gen Intel Core Processors, Pentium Gold and Celeron Processors 
- Robust Power Solution: 16 + 1 power solution rated for 70A per stage with dual ProCool II power connectors, high-quality alloy chokes, and durable capacitors to support multi-core processors 
- Optimized VRM Thermals: Massive heatsinks with integrated I/O cover and high-conductivity thermal pads. 
- Ample M.2 Support: One PCIe 4.0 M.2 slot with a heatsink and backplate, and three PCIe 4.0 M.2 slots with heatsinks 
- Abundant Connectivity: USB 3.2 Gen 2×2 Type-C rear I/O port and additional front-panel connector with PD 3.0 up to 30W, USB 3.2 Gen 2 and Gen 1 ports, PCIe 5.0 x16 SafeSlot, HDMI 2.1, and DisplayPort 1.4 
- High-Performance Networking: On-board WiFi 6E (802.11ax) and Intel 2.5 Gb Ethernet with ASUS LANGuard",in stock,new,1260 GEL,https://ivago.ge/product/asus-rog-strix-z790-a-gaming-wifi-ii-s1700-z790-4xddr5-m-2-hdmi-dp-wi-fi-bt-atx/,https://ivago.ge/wp-content/uploads/2026/01/2-25.webp,Ivago,,deda-daphebi
-6696,ASUS PRIME Z790M-PLUS s1700 Z790 4xDDR5 M.2 HDMI DP mATX,"BIOS update may be required when used with some 14th generation Intel Core processors, visit ASUS support website for more information 
- Intel LGA 1700 socket: Ready for 14th & 13th & 12th Gen Intel processors 
- Enhanced Power Solution: 10+1 DrMOS, 6-layer PCB, ProCool sockets, alloy chokes and durable capacitors for stable power delivery 
- Next-gen connectivity: PCIe 5.0,DDR5, Intel 1 Gb Ethernet, USB 3.2 Gen2x2 Type-C, front panel USB 3.2 Gen 1 Type-C, Thunderbolt (USB4) header support 
- ASUS OptiMem II: Careful routing of traces and vias, plus ground layer optimizations to preserve signal integrity for improved memory overclocking 
- Comprehensive cooling: Large VRM heatsink, PCH heatsink, hybrid fan headers and Fan Xpert 4(with AI Cooling II)",out of stock,new,680 GEL,https://ivago.ge/product/asus-prime-z790m-plus-s1700-z790-4xddr5-m-2-hdmi-dp-matx/,https://ivago.ge/wp-content/uploads/2026/01/8-20.webp,Ivago,,deda-daphebi
-6690,ASUS TUF GAMING Z790-PLUS WIFI D4,"BIOS update may be required when used with some 14th generation Intel Core processors, visit ASUS support website for more information 
- Intel LGA 1700 socket: Ready for 14th & 13th & 12th Gen Intel Core processors, support PCIe 5.0 and out of box Windows 11 ready 
- Enhanced Power Solution: 16+1 DrMOS, ProCool sockets, military-grade TUF components, and Digi+ VRM for maximum durability and performance 
- Ultra Fast Gaming Networking : WiFi 6 AX201 (802.11 ax), Intel I225-V 2.5Gb LAN, TUF LANGuard and TurboLAN technology 
- Fastest Connectivity: 4x M.2/NVMe SSD, Front panel USB 3.2 Gen 2 Type-C header, USB Gen 2×2 Type-C and Thunderbolt 4 (USB4)header 
- PC DIY Friendly: SafeDIMM, PCIe 5.0 Safeslot, Q-LED, M.2 Q-Latch, Pre-mount I/O shield 
- New TUF Gaming Aesthetics: New ID design, Synchronizable LED effects across a vast portfolio of compatible PC gear, including addressable RGB strips with Aura Sync 
- Immersive Gaming Audio & AI Noise Cancellation",in stock,new,750 GEL,https://ivago.ge/product/asus-tuf-gaming-z790-plus-wifi-d4/,https://ivago.ge/wp-content/uploads/2026/01/1-21.webp,Ivago,,deda-daphebi
-6684,ASUS ROG STRIX Z790-F GAMING WIFI s1700 Z790 4xDDR5 M.2 HDMI DP Wi-Fi BT ATX,"BIOS update may be required when used with some 14th generation Intel Core processors, visit ASUS support website for more information 
- Intel LGA 1700 socket: Ready for 14th & 13th & 12th Gen Intel Core Processors, Pentium Gold and Celeron Processors 
- Robust Power Solution: 16 + 1 power solution rated for 90A per stage with with dual ProCool II power connectors, high-quality alloy chokes, and durable capacitors to support multi-core processors 
- Ample M.2 Support: One PCIe 4.0 M.2 slot with a heatsink and backplate, and three PCIe 4.0 M.2 slots with heatsinks 
- Abundant Connectivity: USB 3.2 Gen 2×2 Type-C rear I/O port and additional additional front-panel connector with PD 3.0 up to 30W, USB 3.2 Gen 2 and Gen 1 ports, PCIe 5.0 x16 SafeSlot, HDMI 2.1, and DisplayPort 1.4 
- High-Performance Networking: On-board WiFi 6E (802.11ax) and Intel 2.5 Gb Ethernet with ASUS LANGuard 
- ntelligent Control: ASUS-exclusive AI Overclocking, AI Cooling II",in stock,new,1430 GEL,https://ivago.ge/product/asus-rog-strix-z790-f-gaming-wifi-s1700-z790-4xddr5-m-2-hdmi-dp-wi-fi-bt-atx/,https://ivago.ge/wp-content/uploads/2026/01/1-20.webp,Ivago,,deda-daphebi
-6677,ASRock Z790M PG LightningD4 s1700 Z790 4xDDR4 M.2 HDMI DP mATX,"BIOS update may be required when used with some 14th generation Intel Core processors. 
- Supports 14th / 13th / 12th Gen Intel Core Processors (LGA1700). 
- Supports DDR4 5333MHz(OC). 
- 10+1+1 Power Phase, Dr.MOS for VCore+GT. 
- 1 PCIe 4.0 x16, 1 PCIe 3.0 x16, 1 PCIe 3.0 x1: 1 M.2 Key E. 
- Graphics Output Options: HDMI. 
- Realtek ALC897 7.1 CH HD Audio Codec Nahimic Audio. 
- 4 SATA3, 1 Hyper M.2 (PCIe Gen4x4): 1 Hyper M.2 (SATA & PCIe Gen4x4). 
- 1 USB 3.2 Gen2 Rear Type-A: 1 USB 3.2 Gen2 Rear Type-C, 1 USB 3.2 Gen1 Front Type-C. 
- 6 USB 3.2 Gen1 Type-A (4 Rear, 2 Front): 6 USB 2.0 (2 Rear, 4 Front). 
- Intel 1G LAN. 
- Supports ASRock Auto Driver Installer.",out of stock,new,570 GEL,https://ivago.ge/product/asrock-z790m-pg-lightningd4-s1700-z790-4xddr4-m-2-hdmi-dp-matx/,https://ivago.ge/wp-content/uploads/2026/01/1-11.png,Ivago,,deda-daphebi
+6827,Asus X870 MAX GAMING WIFI7,"Asus X870 MAX GAMING WIFI7 — მახასიათებლები 
+ 
+ სოკეტი: AM5 
+ ჩიფსეტი: AMD X870 
+ მეხსიერების ტიპი: DDR5 
+ მაქს. მეხსიერება: 256 GB 
+ RAM სლოტები: 4 DIMM 
+ PCI Express: Ryzen 9000/7000: PCIe 5.0 x16; Ryzen 8000: PCIe 4.0 x16 (x8/x4 რეჟიმი); X870: 2×PCIe 4.0 x16 (x1 რეჟიმი), PCIe 3.0 x16 (x1 რეჟიმი) 
+ M.2: 3 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
+ Wi‑Fi: Wi‑Fi 7 
+ Bluetooth: Bluetooth 5.4 
+ LAN: 1 x Realtek 2.5Gb Ethernet ASUS LANGuard 
+ ფორმ-ფაქტორი: ATX 
+ თავსებადი პროცესორები: AMD Socket AM5 for AMD Ryzen 9000 & 8000 & 7000 Series Desktop Processors* * Refer to https://www.asus.com/support/download-center/ for CPU support list. 
+ BIOS: 256 Mb Flash ROM, UEFI AMI BIOS 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.asus.com/motherboards-components/motherboards/others/x870-max-gaming-wifi7/techspec/  
+ იხილეთ ასევე:  დედა დაფები  ·  ASUS",in stock,new,1000 GEL,https://ivago.ge/product/asus-x870-max-gaming-wifi7/,https://ivago.ge/wp-content/uploads/2026/01/1-37.webp,Ivago,,deda-daphebi
+6816,Asus X870 MAX GAMING WIFI7 W,"Asus X870 MAX GAMING WIFI7 W — მახასიათებლები 
+ 
+ სოკეტი: AM5 
+ ჩიფსეტი: AMD X870 
+ მეხსიერების ტიპი: DDR5 
+ მაქს. მეხსიერება: 256 GB 
+ RAM სლოტები: 4 DIMM 
+ PCI Express: Ryzen 9000/7000: PCIe 5.0 x16; Ryzen 8000: PCIe 4.0 x16 (x8/x4 რეჟიმი); X870: 2×PCIe 4.0 x16 (x1 რეჟიმი), PCIe 3.0 x16 (x1 რეჟიმი) 
+ M.2: 3 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
+ Wi‑Fi: Wi‑Fi 7 
+ Bluetooth: Bluetooth 5.4 
+ LAN: 1 x Realtek 2.5Gb Ethernet ASUS LANGuard 
+ ფორმ-ფაქტორი: ATX 
+ თავსებადი პროცესორები: AMD Socket AM5 for AMD Ryzen 9000 & 8000 & 7000 Series Desktop Processors* * Refer to https://www.asus.com/support/download-center/ for CPU support list. 
+ BIOS: 256 Mb Flash ROM, UEFI AMI BIOS 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.asus.com/motherboards-components/motherboards/others/x870-max-gaming-wifi7-w/techspec/  
+ იხილეთ ასევე:  დედა დაფები  ·  ASUS",in stock,new,1000 GEL,https://ivago.ge/product/asus-x870-max-gaming-wifi7-w/,https://ivago.ge/wp-content/uploads/2026/01/1-36.webp,Ivago,,deda-daphebi
+6807,Asus Prime B760M-R D4,"Asus Prime B760M-R D4 — მახასიათებლები 
+ 
+ სოკეტი: LGA 1700 
+ ჩიფსეტი: Intel B760 
+ მეხსიერების ტიპი: DDR4 
+ მაქს. მეხსიერება: 64 GB 
+ RAM სლოტები: 2 DIMM 
+ PCI Express: PCIe 4.0 x16; 2×PCIe 4.0 x1 
+ M.2: 2 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
+ LAN: 1 x Realtek 2.5Gb Ethernet 
+ ფორმ-ფაქტორი: mATX 
+ BIOS: 128 Mb Flash ROM, UEFI AMI BIOS 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.asus.com/motherboards-components/motherboards/prime/prime-b760m-r-d4/techspec/  
+ იხილეთ ასევე:  დედა დაფები  ·  ASUS",out of stock,new,320 GEL,https://ivago.ge/product/asus-prime-b760m-r-d4/,https://ivago.ge/wp-content/uploads/2026/01/1-35.webp,Ivago,,deda-daphebi
+6800,Asus Prime B760M-A-CSM,"Asus Prime B760M-A-CSM — მახასიათებლები 
+ 
+ სოკეტი: LGA 1700 
+ ჩიფსეტი: Intel B760 
+ მეხსიერების ტიპი: DDR5 
+ მაქს. მეხსიერება: 128 GB 
+ RAM სლოტები: 4 DIMM 
+ PCI Express: PCIe 4.0 x16; PCIe 4.0 x16 (x4 რეჟიმი); PCIe 4.0 x16 (x1 რეჟიმი) 
+ M.2: 2 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
+ LAN: 1 x Realtek 2.5Gb Ethernet 
+ ფორმ-ფაქტორი: mATX 
+ BIOS: 128 Mb Flash ROM, UEFI AMI BIOS 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.asus.com/motherboards-components/motherboards/prime/prime-b760m-a-csm/techspec/  
+ იხილეთ ასევე:  დედა დაფები  ·  ASUS",in stock,new,450 GEL,https://ivago.ge/product/asus-prime-b760m-a-csm/,https://ivago.ge/wp-content/uploads/2026/01/1-34.webp,Ivago,,deda-daphebi
+6789,Asus Prime B760M-F WIFI,"Asus Prime B760M-F WIFI — მახასიათებლები 
+ 
+ სოკეტი: LGA 1700 
+ ჩიფსეტი: Intel B760 
+ მეხსიერების ტიპი: DDR5 
+ მაქს. მეხსიერება: 96 GB 
+ RAM სლოტები: 2 DIMM 
+ PCI Express: PCIe 5.0 x16; PCIe 4.0 x1 
+ M.2: 2 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
+ Wi‑Fi: Wi‑Fi 6 
+ Bluetooth: Bluetooth 5.3 
+ LAN: 1 x Realtek 1Gb Ethernet ASUS LANGuard 
+ ფორმ-ფაქტორი: mATX 
+ BIOS: 128 Mb Flash ROM, UEFI AMI BIOS 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.asus.com/motherboards-components/motherboards/prime/prime-b760m-f-wifi/techspec/  
+ იხილეთ ასევე:  დედა დაფები  ·  ASUS",out of stock,new,440 GEL,https://ivago.ge/product/asus-prime-b760m-f-wifi/,https://ivago.ge/wp-content/uploads/2026/01/1-33.webp,Ivago,,deda-daphebi
+6780,Asus PRIME Z890-P,"Asus PRIME Z890-P — მახასიათებლები 
+ 
+ სოკეტი: LGA 1851 
+ ჩიფსეტი: Intel Z890 
+ მეხსიერების ტიპი: DDR5 
+ მაქს. მეხსიერება: 256 GB 
+ RAM სლოტები: 4 DIMM 
+ PCI Express: PCIe 5.0 x16; 2×PCIe 4.0 x16 (x4 რეჟიმი); PCIe 4.0 x16 (x1 რეჟიმი) 
+ M.2: 4 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
+ LAN: 1 x Realtek 2.5Gb Ethernet ASUS LANGuard 
+ ფორმ-ფაქტორი: ATX 
+ BIOS: 256 (128+128) Mb Flash ROM, UEFI AMI BIOS 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.asus.com/motherboards-components/motherboards/prime/prime-z890-p/techspec/  
+ იხილეთ ასევე:  დედა დაფები  ·  ASUS",in stock,new,830 GEL,https://ivago.ge/product/asus-prime-z890-p/,https://ivago.ge/wp-content/uploads/2026/01/1-32.webp,Ivago,,deda-daphebi
+6770,Asus PRIME Z890-P WIFI,"Asus PRIME Z890-P WIFI — მახასიათებლები 
+ 
+ სოკეტი: LGA 1851 
+ ჩიფსეტი: Intel Z890 
+ მეხსიერების ტიპი: DDR5 
+ მაქს. მეხსიერება: 256 GB 
+ RAM სლოტები: 4 DIMM 
+ PCI Express: PCIe 5.0 x16; 2×PCIe 4.0 x16 (x4 რეჟიმი); PCIe 4.0 x16 (x1 რეჟიმი) 
+ M.2: 4 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
+ Wi‑Fi: Wi‑Fi 7 
+ Bluetooth: Bluetooth 5.4 
+ LAN: 1 x Realtek 2.5Gb Ethernet ASUS LANGuard 
+ ფორმ-ფაქტორი: ATX 
+ BIOS: 256 (128+128) Mb Flash ROM, UEFI AMI BIOS 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.asus.com/motherboards-components/motherboards/prime/prime-z890-p-wifi/techspec/  
+ იხილეთ ასევე:  დედა დაფები  ·  ASUS",out of stock,new,835 GEL,https://ivago.ge/product/asus-prime-z890-p-wifi/,https://ivago.ge/wp-content/uploads/2026/01/1-31.webp,Ivago,,deda-daphebi
+6761,ASUS TUF GAMING B760-PLUS WIFI s1700 B760 4xDDR5 M.2 HDMI DP Wi-Fi BT ATX,"ASUS TUF GAMING B760-PLUS WIFI s1700 B760 4xDDR5 M.2 HDMI DP Wi-Fi BT ATX — მახასიათებლები 
+ 
+ სოკეტი: LGA 1700 
+ ჩიფსეტი: Intel B760 
+ მეხსიერების ტიპი: DDR5 
+ მაქს. მეხსიერება: 192 GB 
+ RAM სლოტები: 4 DIMM 
+ PCI Express: PCIe 5.0 x16; PCIe 3.0 x16 (x4 რეჟიმი); 2×PCIe 3.0 x1 
+ M.2: 3 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
+ Wi‑Fi: Wi‑Fi 6 
+ Bluetooth: Bluetooth 5.2 
+ LAN: 1 x Realtek 2.5Gb Ethernet TUF LANGuard 
+ ფორმ-ფაქტორი: ATX 
+ BIOS: 128 Mb Flash ROM, UEFI AMI BIOS 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-b760-plus-wifi/techspec/  
+ იხილეთ ასევე:  დედა დაფები  ·  ASUS",out of stock,new,575 GEL,https://ivago.ge/product/asus-tuf-gaming-b760-plus-wifi-s1700-b760-4xddr5-m-2-hdmi-dp-wi-fi-bt-atx/,https://ivago.ge/wp-content/uploads/2026/01/1-30.webp,Ivago,,deda-daphebi
+6752,ASUS Motherboard TUF GAMING Z890-PRO WIFI s1851 Z890 4xDDR5 M.2 DP HDMI Wi-Fi BT ATX,"ASUS Motherboard TUF GAMING Z890-PRO WIFI s1851 Z890 4xDDR5 M.2 DP HDMI Wi-Fi BT ATX — მახასიათებლები 
+ 
+ სოკეტი: LGA 1851 
+ ჩიფსეტი: Intel Z890 
+ მეხსიერების ტიპი: DDR5 
+ მაქს. მეხსიერება: 256 GB 
+ RAM სლოტები: 4 DIMM 
+ PCI Express: PCIe 5.0 x16; PCIe 4.0 x16 (x4 რეჟიმი); PCIe 4.0 x4; 2×PCIe 4.0 x1 
+ M.2: 4 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
+ Wi‑Fi: Wi‑Fi 7 
+ Bluetooth: Bluetooth 5.4 
+ LAN: 1 x Intel 2.5Gb Ethernet TUF LANGuard 
+ ფორმ-ფაქტორი: ATX 
+ BIOS: 256 Mb Flash ROM, UEFI AMI BIOS 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-z890-pro-wifi/techspec/  
+ იხილეთ ასევე:  დედა დაფები  ·  ASUS",in stock,new,1140 GEL,https://ivago.ge/product/asus-motherboard-tuf-gaming-z890-pro-wifi-s1851-z890-4xddr5-m-2-dp-hdmi-wi-fi-bt-atx/,https://ivago.ge/wp-content/uploads/2026/01/1-29.webp,Ivago,,deda-daphebi
+6742,ASUS TUF GAMING Z890-PLUS WIFI s1851 Z890 4xDDR5 M.2 DP HDMI Wi-Fi BT ATX,"ASUS TUF GAMING Z890-PLUS WIFI s1851 Z890 4xDDR5 M.2 DP HDMI Wi-Fi BT ATX — მახასიათებლები 
+ 
+ სოკეტი: LGA 1851 
+ ჩიფსეტი: Intel Z890 
+ მეხსიერების ტიპი: DDR5 
+ მაქს. მეხსიერება: 256 GB 
+ RAM სლოტები: 4 DIMM 
+ PCI Express: PCIe 5.0 x16; PCIe 4.0 x16 (x4 რეჟიმი); PCIe 4.0 x4; 2×PCIe 4.0 x1 
+ M.2: 4 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
+ Wi‑Fi: Wi‑Fi 7 
+ Bluetooth: Bluetooth 5.4 
+ LAN: 1 x Intel 2.5Gb Ethernet TUF LANGuard 
+ ფორმ-ფაქტორი: ATX 
+ BIOS: 256 Mb Flash ROM, UEFI AMI BIOS 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-z890-plus-wifi/techspec/  
+ იხილეთ ასევე:  დედა დაფები  ·  ASUS",in stock,new,1050 GEL,https://ivago.ge/product/asus-tuf-gaming-z890-plus-wifi-s1851-z890-4xddr5-m-2-dp-hdmi-wi-fi-bt-atx/,https://ivago.ge/wp-content/uploads/2026/01/1-28.webp,Ivago,,deda-daphebi
+6735,GIGABYTE Motherboard Z790 A PRO X WIFI7 s1700 Z790 4xDDR5 M.2 Wi-Fi ATX,"GIGABYTE Motherboard Z790 A PRO X WIFI7 s1700 Z790 4xDDR5 M.2 Wi-Fi ATX — მახასიათებლები 
+ 
+ სოკეტი: LGA 1700 
+ ჩიფსეტი: Intel Z790 
+ მეხსიერების ტიპი: DDR5 
+ მაქს. მეხსიერება: 256 GB 
+ RAM სლოტები: 4 DIMM 
+ PCI Express: PCIe 5.0 x16; PCIe 4.0 x16 (x4 რეჟიმი); PCIe 4.0 x16 (x4 რეჟიმი) 
+ M.2: 5 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
+ Wi‑Fi: Wi‑Fi 7 
+ Bluetooth: Bluetooth 5.4 
+ LAN: Realtek 5GbE LAN chip 
+ ფორმ-ფაქტორი: ATX 
+ PCIe სლოტები (ფიზიკური ფორმატი): 1 × x16 
+ PCIe თავსებადობა: M2C_CPU-ის გამოყენებისას PCIEX16 მუშაობს მაქსიმუმ x8 რეჟიმში 
+ BIOS: 1 x 256 Mbit flash Use of licensed AMI UEFI BIOS PnP 1.0a, DMI 2.7, WfM 2.0, SM BIOS 2.7, ACPI 5.0 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.gigabyte.com/Motherboard/Z790-AORUS-PRO-X-WIFI7/sp  
+ იხილეთ ასევე:  დედა დაფები  ·  Gigabyte",in stock,new,1070 GEL,https://ivago.ge/product/gigabyte-motherboard-z790-a-pro-x-wifi7-s1700-z790-4xddr5-m-2-wi-fi-atx/,https://ivago.ge/wp-content/uploads/2026/01/1-27.webp,Ivago,,deda-daphebi
+6728,ASUS PRIME Z790-P WIFI s1700 Z790 4xDDR5 M.2 HDMI DP Wi-Fi BT ATX,"ASUS PRIME Z790-P WIFI s1700 Z790 4xDDR5 M.2 HDMI DP Wi-Fi BT ATX — მახასიათებლები 
+ 
+ სოკეტი: LGA 1700 
+ ჩიფსეტი: Intel Z790 
+ მეხსიერების ტიპი: DDR5 
+ მაქს. მეხსიერება: 192 GB 
+ RAM სლოტები: 4 DIMM 
+ PCI Express: PCIe 5.0 x16; 3×PCIe 4.0 x16 (x4 რეჟიმი); PCIe 3.0 x1 
+ M.2: 3 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
+ Wi‑Fi: Wi‑Fi 6 
+ Bluetooth: Bluetooth 5.2 
+ LAN: 1 x Realtek 2.5Gb Ethernet 
+ ფორმ-ფაქტორი: ATX 
+ BIOS: 192 (128+64) Mb Flash ROM, UEFI AMI BIOS 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.asus.com/motherboards-components/motherboards/prime/prime-z790-p-wifi/techspec/  
+ იხილეთ ასევე:  დედა დაფები  ·  ASUS",in stock,new,630 GEL,https://ivago.ge/product/asus-prime-z790-p-wifi-s1700-z790-4xddr5-m-2-hdmi-dp-wi-fi-bt-atx/,https://ivago.ge/wp-content/uploads/2026/01/1-26.webp,Ivago,,deda-daphebi
+6718,ASUS TUF GAMING Z790-PLUS WIFI s1700 Z790 4xDDR5 M.2 HDMI DP Wi-Fi BT ATX,"ASUS TUF GAMING Z790-PLUS WIFI s1700 Z790 4xDDR5 M.2 HDMI DP Wi-Fi BT ATX — მახასიათებლები 
+ 
+ სოკეტი: LGA 1700 
+ ჩიფსეტი: Intel Z790 
+ მეხსიერების ტიპი: DDR5 
+ მაქს. მეხსიერება: 192 GB 
+ RAM სლოტები: 4 DIMM 
+ PCI Express: PCIe 5.0 x16; PCIe 4.0 x16 (x4 რეჟიმი); PCIe 4.0 x4; 2×PCIe 3.0 x1 
+ M.2: 4 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
+ Wi‑Fi: Wi‑Fi 6E 
+ Bluetooth: Bluetooth 5.3 
+ LAN: 1 x Intel 2.5Gb Ethernet TUF LANGuard 
+ ფორმ-ფაქტორი: ATX 
+ BIOS: 192 (128+64) Mb Flash ROM, UEFI AMI BIOS 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-z790-plus-wifi/techspec/  
+ იხილეთ ასევე:  დედა დაფები  ·  ASUS",out of stock,new,915 GEL,https://ivago.ge/product/asus-tuf-gaming-z790-plus-wifi-s1700-z790-4xddr5-m-2-hdmi-dp-wi-fi-bt-atx/,https://ivago.ge/wp-content/uploads/2026/01/1-25.webp,Ivago,,deda-daphebi
+6713,ASUS PRIME Z790-A WIFI s1700 Z790 4xDDR5 M.2 HDMI DP Wi-Fi BT ATX,"ASUS PRIME Z790-A WIFI s1700 Z790 4xDDR5 M.2 HDMI DP Wi-Fi BT ATX — მახასიათებლები 
+ 
+ სოკეტი: LGA 1700 
+ ჩიფსეტი: Intel Z790 
+ მეხსიერების ტიპი: DDR5 
+ მაქს. მეხსიერება: 192 GB 
+ RAM სლოტები: 4 DIMM 
+ PCI Express: PCIe 5.0 x16; PCIe 4.0 x16 (x4 რეჟიმი); PCIe 4.0 x4; 2×PCIe 3.0 x1 
+ M.2: 4 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
+ Wi‑Fi: Wi‑Fi 6E 
+ Bluetooth: Bluetooth 5.3 
+ LAN: 1 x Intel 2.5Gb Ethernet ASUS LANGuard 
+ ფორმ-ფაქტორი: ATX 
+ BIOS: 256 Mb Flash ROM, UEFI AMI BIOS 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.asus.com/motherboards-components/motherboards/prime/prime-z790-a-wifi/techspec/  
+ იხილეთ ასევე:  დედა დაფები  ·  ASUS",in stock,new,790 GEL,https://ivago.ge/product/asus-prime-z790-a-wifi-s1700-z790-4xddr5-m-2-hdmi-dp-wi-fi-bt-atx/,https://ivago.ge/wp-content/uploads/2026/01/1-24.webp,Ivago,,deda-daphebi
+6706,ASUS ROG STRIX Z790-A GAMING WIFI II s1700 Z790 4xDDR5 M.2 HDMI DP Wi-Fi BT ATX,"ASUS ROG STRIX Z790-A GAMING WIFI II s1700 Z790 4xDDR5 M.2 HDMI DP Wi-Fi BT ATX — მახასიათებლები 
+ 
+ სოკეტი: LGA 1700 
+ ჩიფსეტი: Intel Z790 
+ მეხსიერების ტიპი: DDR5 
+ მაქს. მეხსიერება: 192 GB 
+ RAM სლოტები: 4 DIMM 
+ PCI Express: PCIe 5.0 x16; PCIe 4.0 x16 (x4 რეჟიმი); PCIe 3.0 x1 
+ M.2: 5 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
+ Wi‑Fi: Wi‑Fi 7 
+ Bluetooth: Bluetooth 5.4 
+ LAN: 1 x Intel 2.5Gb Ethernet ASUS LANGuard 
+ ფორმ-ფაქტორი: ATX 
+ BIOS: 256 Mb Flash ROM, UEFI AMI BIOS 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://rog.asus.com/motherboards/rog-strix/rog-strix-z790-a-gaming-wifi-ii/spec/  
+ იხილეთ ასევე:  დედა დაფები  ·  ASUS",in stock,new,1260 GEL,https://ivago.ge/product/asus-rog-strix-z790-a-gaming-wifi-ii-s1700-z790-4xddr5-m-2-hdmi-dp-wi-fi-bt-atx/,https://ivago.ge/wp-content/uploads/2026/01/2-25.webp,Ivago,,deda-daphebi
+6696,ASUS PRIME Z790M-PLUS s1700 Z790 4xDDR5 M.2 HDMI DP mATX,"ASUS PRIME Z790M-PLUS s1700 Z790 4xDDR5 M.2 HDMI DP mATX — მახასიათებლები 
+ 
+ სოკეტი: LGA 1700 
+ ჩიფსეტი: Intel Z790 
+ მეხსიერების ტიპი: DDR5 
+ მაქს. მეხსიერება: 192 GB 
+ RAM სლოტები: 4 DIMM 
+ PCI Express: PCIe 5.0 x16; PCIe 4.0 x16 (x4 რეჟიმი); 2×PCIe 4.0 x1 
+ M.2: 3 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
+ LAN: 1 x Intel 1Gb Ethernet ASUS LANGuard 
+ ფორმ-ფაქტორი: mATX 
+ BIOS: 192 (128+64) Mb Flash ROM, UEFI AMI BIOS 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.asus.com/motherboards-components/motherboards/prime/prime-z790m-plus/techspec/  
+ იხილეთ ასევე:  დედა დაფები  ·  ASUS",out of stock,new,680 GEL,https://ivago.ge/product/asus-prime-z790m-plus-s1700-z790-4xddr5-m-2-hdmi-dp-matx/,https://ivago.ge/wp-content/uploads/2026/01/8-20.webp,Ivago,,deda-daphebi
+6690,ASUS TUF GAMING Z790-PLUS WIFI D4,"ASUS TUF GAMING Z790-PLUS WIFI D4 — მახასიათებლები 
+ 
+ სოკეტი: LGA 1700 
+ ჩიფსეტი: Intel Z790 
+ მეხსიერების ტიპი: DDR4 
+ მაქს. მეხსიერება: 128 GB 
+ RAM სლოტები: 4 DIMM 
+ PCI Express: PCIe 5.0 x16; PCIe 4.0 x16 (x4 რეჟიმი); PCIe 4.0 x4; 2×PCIe 3.0 x1 
+ M.2: 4 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
+ Wi‑Fi: Wi‑Fi 6 
+ Bluetooth: Bluetooth 5.2 
+ LAN: 1 x Intel 2.5Gb Ethernet TUF LANGuard 
+ ფორმ-ფაქტორი: ATX 
+ BIOS: 192 (128+64) Mb Flash ROM, UEFI AMI BIOS 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.asus.com/motherboards-components/motherboards/tuf-gaming/tuf-gaming-z790-plus-wifi-d4/techspec/  
+ იხილეთ ასევე:  დედა დაფები  ·  ASUS",in stock,new,750 GEL,https://ivago.ge/product/asus-tuf-gaming-z790-plus-wifi-d4/,https://ivago.ge/wp-content/uploads/2026/01/1-21.webp,Ivago,,deda-daphebi
+6684,ASUS ROG STRIX Z790-F GAMING WIFI s1700 Z790 4xDDR5 M.2 HDMI DP Wi-Fi BT ATX,"ASUS ROG STRIX Z790-F GAMING WIFI s1700 Z790 4xDDR5 M.2 HDMI DP Wi-Fi BT ATX — მახასიათებლები 
+ 
+ სოკეტი: LGA 1700 
+ ჩიფსეტი: Intel Z790 
+ მეხსიერების ტიპი: DDR5 
+ მაქს. მეხსიერება: 192 GB 
+ RAM სლოტები: 4 DIMM 
+ PCI Express: PCIe 5.0 x16; 2×PCIe 4.0 x16 (x4 რეჟიმი); PCIe 3.0 x1 
+ M.2: 4 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
+ Wi‑Fi: Wi‑Fi 6E 
+ Bluetooth: Bluetooth 5.3 
+ LAN: 1 x Intel 2.5Gb Ethernet ASUS LANGuard 
+ ფორმ-ფაქტორი: ATX 
+ BIOS: 256 Mb Flash ROM, UEFI AMI BIOS 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://rog.asus.com/motherboards/rog-strix/rog-strix-z790-f-gaming-wifi-model/spec/  
+ იხილეთ ასევე:  დედა დაფები  ·  ASUS",in stock,new,1430 GEL,https://ivago.ge/product/asus-rog-strix-z790-f-gaming-wifi-s1700-z790-4xddr5-m-2-hdmi-dp-wi-fi-bt-atx/,https://ivago.ge/wp-content/uploads/2026/01/1-20.webp,Ivago,,deda-daphebi
+6677,ASRock Z790M PG LightningD4 s1700 Z790 4xDDR4 M.2 HDMI DP mATX,"ASRock Z790M PG LightningD4 s1700 Z790 4xDDR4 M.2 HDMI DP mATX — მახასიათებლები 
+ 
+ სოკეტი: LGA 1700 
+ ჩიფსეტი: Intel Z790 
+ მეხსიერების ტიპი: DDR4 
+ მაქს. მეხსიერება: 128 GB 
+ RAM სლოტები: 4 DIMM 
+ PCI Express: PCIe 4.0 x16; PCIe 3.0 x16 (x4 რეჟიმი); PCIe 3.0 x1 
+ M.2: 2 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
+ LAN: Intel 1Gb Ethernet 
+ ფორმ-ფაქტორი: mATX 
+ თავსებადი პროცესორები: LGA 1700; Intel Core 14th, 13th and 12th Gen 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://download.asrock.com/Manual/Z790M%20PG%20LightningD4.pdf  
+ იხილეთ ასევე:  დედა დაფები",out of stock,new,570 GEL,https://ivago.ge/product/asrock-z790m-pg-lightningd4-s1700-z790-4xddr4-m-2-hdmi-dp-matx/,https://ivago.ge/wp-content/uploads/2026/01/1-11.png,Ivago,,deda-daphebi
 6675,AMD Ryzen 9 9900X3D,"AMD Ryzen 9 9900X3D — ახალი პროდუქტი ივაგო (IVAGO)-ში კარგ ფასად. ხელმისაწვდომია განვადება, ოფიციალური გარანტია და სწრაფი მიწოდება საქართველოში. ნახე ფასი, ფოტოები და სრული ტექნიკური მახასიათებლები.",out of stock,new,2050 GEL,https://ivago.ge/product/amd-ryzen-9-9900x3d/,https://ivago.ge/wp-content/uploads/2026/09/AMD-Ryzen-9-9900X3D.png,Ivago,,protsesorebi
 6662,ASUS Graphic Card Radeon RX 9070 16GB GDDR6 OC PRIME-RX9070-O16G,"16GB 256-Bit GDDR6 
  1 x HDMI 2.1b 3 x DisplayPort 2.1a 
@@ -4719,32 +4965,74 @@ PCI-Express 5.0 16x* port
 Audio ROG SupremeFX ALC4080 
 2 x USB4 40 Gbps(Type-C)ports, DP-ALT Mode compatible 
 Intel 2.5 GbE LAN + Wi-Fi 7 and Bluetooth 5.4",in stock,new,1450 GEL,https://ivago.ge/product/rog-strix-x870-f-gaming-wifi-soket-am5/,https://ivago.ge/wp-content/uploads/2025/11/1-2.png,Ivago,,deda-daphebi
-6067,ASUS ROG STRIX X870-A GAMING WIFI,"Socket AMD AM5for AMD Ryzen 9000/8000/7000 processor 
-4 dual-channelDDR5 8000 MHz (O.C.) memory slots 
-PCI-Express 5.0 16x* port 
-2 x M.2 PCIe 5.0 x4*+ 2 x M.2 PCIe 4.0 x4 
-Realtek 7.1 surround sound 
-2 x USB4 40 Gbps(Type-C)ports, DP-ALT Mode compatible 
-Intel 2.5 GbE LAN + Wi-Fi 7 and Bluetooth 5.4",in stock,new,1350 GEL,https://ivago.ge/product/asus-rog-strix-x870-a-gaming-wifi-soket-am5/,https://ivago.ge/wp-content/uploads/2025/11/1-1.png,Ivago,,deda-daphebi
-6033,ASUS PRIME X870-P WIFI,"Compatible Processors: Ryzen 9000, 8000, and 7000 Series (AM5) 
-Memory Support: 4 x DDR5 DIMM slots, up to 256GB 
-Expansion Slots: 1 x PCIe 5.0 x16, 4 x PCIe 4.0 x16 
-Storage: 4 x M.2 slots, 2 x SATA 6Gb/s ports 
-USB Ports: Rear: 2 x USB4, 1 x USB 10Gbps, 3 x USB 5Gbps, 4 x USB 2.0 
-Back I/O Ports: 2 x USB4, 1 x USB 10Gbps port, 3 x USB 5Gbps ports, 4 x USB 2.0 ports, HDMI, Realtek 2.5Gb Ethernet, Audio jacks, BIOS FlashBack button 
-RAID Support: Raid 0, 1, 5, 10 
-Form Factor: ATX",in stock,new,810 GEL,https://ivago.ge/product/asus-prime-x870-p-wifi/,https://ivago.ge/wp-content/uploads/2025/11/1.png,Ivago,,deda-daphebi
-6027,MSI Z890 GAMING PLUS WIFI,"Compatible Processors: Intel Core Ultra Processors (Series 2) 
-Memory: 4x DDR5 UDIMM slots, up to 256GB 
-Expansion Slots: 3x PCI-E x16, 1x PCI-E x1 
-Storage: 4x M.2, 4x SATA 6G 
-USB Ports: 
-Rear: 4x USB 2.0; 2x USB 5Gbps Type A; 1x USB 10Gbps Type A; 1x USB 10Gbps Type C 
-Front: 4x USB 2.0; 4x USB 5Gbps Type A; 1x USB 20Gbps Type C 
-RAID: 0, 1, 5, 10 
-Back I/O Ports: DisplayPort; Mouse / Keyboard; USB 2.0; 5G LAN; Wi-Fi / Bluetooth; Audio Connectors; Flash BIOS Button; Thunderbolt 4 40Gbps (Type-C) 
-HDMI; USB 5Gbps Type-A; USB 10Gbps Type-C; USB 10Gbps Type-A 
-Form Factor: ATX",in stock,new,930 GEL,https://ivago.ge/product/msi-z890-gaming-plus-wifi/,https://ivago.ge/wp-content/uploads/2025/11/1.jpg,Ivago,,deda-daphebi
+6067,ASUS ROG STRIX X870-A GAMING WIFI,"ASUS ROG STRIX X870-A GAMING WIFI — მახასიათებლები 
+ 
+ სოკეტი: AM5 
+ ჩიფსეტი: AMD X870 
+ მეხსიერების ტიპი: DDR5 
+ მაქს. მეხსიერება: 256 GB 
+ RAM სლოტები: 4 DIMM 
+ PCI Express: Ryzen 9000/7000: PCIe 5.0 x16; Ryzen 8000: PCIe 4.0 x16 (x8/x4 რეჟიმი); X870: PCIe 4.0 x16 (x4 რეჟიმი) 
+ M.2: 4 x M.2 
+ SATA: 2 × SATA 6 Gb/s 
+ Wi‑Fi: Wi‑Fi 7 
+ Bluetooth: Bluetooth 5.4 
+ LAN: 1 x Intel 2.5Gb Ethernet ASUS LANGuard 
+ ფორმ-ფაქტორი: ATX 
+ თავსებადი პროცესორები: AMD Socket AM5 for AMD Ryzen 9000 & 8000 & 7000 Series Desktop Processors* * Refer to www.asus.com for CPU support list. 
+ BIOS: 256 Mb Flash ROM, UEFI AMI BIOS 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://rog.asus.com/motherboards/rog-strix/rog-strix-x870-a-gaming-wifi/spec/  
+ იხილეთ ასევე:  დედა დაფები  ·  ASUS",in stock,new,1350 GEL,https://ivago.ge/product/asus-rog-strix-x870-a-gaming-wifi-soket-am5/,https://ivago.ge/wp-content/uploads/2025/11/1-1.png,Ivago,,deda-daphebi
+6033,ASUS PRIME X870-P WIFI,"ASUS PRIME X870-P WIFI — მახასიათებლები 
+ 
+ სოკეტი: AM5 
+ ჩიფსეტი: AMD X870 
+ მეხსიერების ტიპი: DDR5 
+ მაქს. მეხსიერება: 256 GB 
+ RAM სლოტები: 4 DIMM 
+ PCI Express: Ryzen 9000/7000: PCIe 5.0 x16; Ryzen 8000: PCIe 4.0 x16 (x8/x4 რეჟიმი); X870: 3×PCIe 4.0 x16 (x1 რეჟიმი) 
+ M.2: 4 x M.2 
+ SATA: 2 × SATA 6 Gb/s 
+ Wi‑Fi: Wi‑Fi 7 
+ Bluetooth: Bluetooth 5.4 
+ LAN: 1 x Realtek 2.5Gb Ethernet ASUS LANGuard 
+ ფორმ-ფაქტორი: ATX 
+ თავსებადი პროცესორები: AMD Socket AM5 for AMD Ryzen 9000 & 8000 & 7000 Series Desktop Processors* * Refer to https://www.asus.com/support/download-center/ for CPU support list. 
+ M.2 თავსებადობა: M.2_2-ის გამოყენებისას PCIEX16(G4)_1 ითიშება 
+ M.2 თავსებადობა: M.2_3-ის გამოყენებისას PCIEX16(G4)_2 და PCIEX16(G4)_3 ითიშება 
+ M.2 თავსებადობა: SATA6G_1 ან SATA6G_2-ის გამოყენებისას M.2_4 ითიშება 
+ BIOS: 256 Mb Flash ROM, UEFI AMI BIOS 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.asus.com/motherboards-components/motherboards/prime/prime-x870-p-wifi/techspec/  
+ იხილეთ ასევე:  დედა დაფები  ·  ASUS",in stock,new,810 GEL,https://ivago.ge/product/asus-prime-x870-p-wifi/,https://ivago.ge/wp-content/uploads/2025/11/1.png,Ivago,,deda-daphebi
+6027,MSI Z890 GAMING PLUS WIFI,"MSI Z890 GAMING PLUS WIFI — მახასიათებლები 
+ 
+ სოკეტი: LGA 1851 
+ ჩიფსეტი: Intel Z890 
+ მეხსიერების ტიპი: DDR5 
+ მაქს. მეხსიერება: 256 GB 
+ RAM სლოტები: 4 DIMM 
+ PCI Express: PCIe 5.0 x16; PCIe 4.0 x1; 2 × PCIe 4.0 x4 
+ M.2: 4 x M.2 
+ SATA: 4 × SATA 6 Gb/s 
+ Wi‑Fi: Wi‑Fi 7 
+ Bluetooth: Bluetooth 5.4 
+ LAN: Intel Killer E5000 5Gbps LAN 
+ ფორმ-ფაქტორი: ATX 
+ თავსებადი პროცესორები: Supports Intel Core Ultra Processors (Series 2) 
+ PCIe სლოტები (ფიზიკური ფორმატი): 3 × x16; 1 × x1 
+ აუდიო: Realtek ALC897 Codec 7.1-Channel High Definition Audio 
+ დიაგნოსტიკური ინდიკატორები: 4x EZ Debug LED 
+ 
+ თავსებადობა და შენიშვნა 
+ ზუსტი თავსებადობა დამოკიდებულია სისტემის სხვა კომპონენტებსა და ტექნიკურ მოთხოვნებზე. შეძენამდე გთხოვთ, გადაამოწმოთ პროდუქტის თავსებადობა თქვენს სისტემასთან. პროდუქტის მოდელის კოდი და ტექნიკური სტანდარტების აღნიშვნები დატოვებულია ორიგინალი ფორმით. 
+  ოფიციალური მწარმოებლის საიტი:   https://www.msi.com/Motherboard/Z890-GAMING-PLUS-WIFI/Specification  
+ იხილეთ ასევე:  დედა დაფები  ·  MSI",in stock,new,930 GEL,https://ivago.ge/product/msi-z890-gaming-plus-wifi/,https://ivago.ge/wp-content/uploads/2025/11/1.jpg,Ivago,,deda-daphebi
 6022,AMD Ryzen 9 9950 X 3D,"AMD Ryzen 9 9950 X 3D — ახალი პროდუქტი ივაგო (IVAGO)-ში კარგ ფასად. ხელმისაწვდომია განვადება, ოფიციალური გარანტია და სწრაფი მიწოდება საქართველოში. ნახე ფასი, ფოტოები და სრული ტექნიკური მახასიათებლები.",out of stock,new,2120 GEL,https://ivago.ge/product/amd-ryzen-9-9950-x-3d/,https://ivago.ge/wp-content/uploads/2026/09/AMD-Ryzen-9-9950-X-3D.png,Ivago,,protsesorebi
 6017,AMD Ryzen 7 9800 X 3D,"AMD Ryzen 7 9800 X 3D — ახალი პროდუქტი ივაგო (IVAGO)-ში კარგ ფასად. ხელმისაწვდომია განვადება, ოფიციალური გარანტია და სწრაფი მიწოდება საქართველოში. ნახე ფასი, ფოტოები და სრული ტექნიკური მახასიათებლები.",out of stock,new,1320 GEL,https://ivago.ge/product/amd-ryzen-7-9800-x-3d/,https://ivago.ge/wp-content/uploads/2026/09/AMD-Ryzen-7-9800-X-3D.png,Ivago,,protsesorebi
 6014,Intel Core Ultra 9 285K,"Intel Core Ultra 9 285K — მახასიათებლები 
